@@ -1,5 +1,4 @@
-# ![pHD](https://github.com/SlimeDog/pHD/blob/master/src/main/resources/pHD.png)
-An intelligent manager for HolographicDisplays
+# ![pHD](https://github.com/SlimeDog/pHD/blob/master/src/main/resources/pHD.png) An intelligent manager for HolographicDisplays
 
 ### Overview
 [UNDER CONSTRUCTION]
