@@ -1,4 +1,4 @@
-## pHD :: An intelligent manager for HolographicDisplays
+## pHD ▪ An intelligent manager for HolographicDisplays
 ![pHD-wiki](https://user-images.githubusercontent.com/17748923/76709380-8a187e80-66bb-11ea-9067-6d6905d91d91.png)
 
 ### Overview & Features
@@ -11,11 +11,17 @@
   * SQLITE
   * YAML
 
-### Managed Hologram Types
-* ALWAYS
-* NTIMES
-* MCTIME
-* IRLTIME
+### Hologram Management
+* Types
+  * ALWAYS
+  * NTIMES
+  * MCTIME
+  * IRLTIME
+* Options
+  * acquisition distance
+  * display time
+  * permissions
+  * time of day
 
 ### Commands & Permissions
 * phd help
@@ -29,4 +35,4 @@
 * phd reload
 
 ### Tutorials
-* tbd
+[UNDER CONSTRUCTION]
