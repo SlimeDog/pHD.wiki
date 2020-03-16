@@ -2,4 +2,80 @@
 
 ### Commands: info
 
-[UNDER CONSTRUCTION]
+```
+/phd info <hologram> <type> [page]
+```
+
+### Description
+
+The **info** command displays information about a **pHD**-managed hologram.
+The output is paged, showing 10 holograms per page.
+
+### Required parameters
+
+* Hologram name
+* Hologram type
+  * ALWAYS
+  * NTIMES
+  * MCTIME
+  * IRLTIME
+
+### Optional parameters
+
+* Page number
+
+### Output
+
+* Hologram name
+* Hologram type
+
+### Examples
+
+```
+/phd info hologram_B NTIMES
+Hologram 'hologram_B':
+World: world
+Type:NTIMES
+ShowTime:15s
+ActivationDistance:20.00
+Permission:
+TypeInfo: Show times: 3; Shown to (players 1-3, page 1/1): 
+player_A: 1
+player_B: 3
+player_C: 1
+```
+
+```
+/phd info hologram_B NTIMES
+Hologram 'hologram_B':
+World: world
+Type:NTIMES
+ShowTime:15s
+ActivationDistance:20.00
+Permission:
+TypeInfo: Show times: 3; Shown to (players 1-10, page 1/2): 
+player_A: 1
+player_B: 1
+player_C: 3
+player_D: 1
+player_E: 1
+player_F: 1
+player_G: 2
+player_H: 2
+player_I: 1
+player_J: 1
+TIP: See the next page with /phd info hologram_B NTIMES 2
+```
+
+```
+/phd info hologram_B NTIMES
+Hologram 'hologram_B':
+World: world
+Type:NTIMES
+ShowTime:15s
+ActivationDistance:20.00
+Permission:
+TypeInfo: Show times: 3; Shown to (players 11-12, page 2/2):
+player_K: 3
+player_L: 2
+```
