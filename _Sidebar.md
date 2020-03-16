@@ -4,8 +4,8 @@
 ▪ [Configuration](https://github.com/SlimeDog/pHD/wiki/Configuration)<br>
 ▪ [Localization](https://github.com/SlimeDog/pHD/wiki/Localization)<br>
 ▪ [Commands](https://github.com/SlimeDog/pHD/wiki/Commands)<br>
-&nbsp;&nbsp; ▪ [list](https://github.com/SlimeDog/pHD/wiki/Commands)<br>
-&nbsp;&nbsp; ▪ [info](https://github.com/SlimeDog/pHD/wiki/Commands)<br>
+&nbsp;&nbsp; ▪ [list](https://github.com/SlimeDog/pHD/wiki/Commands-list)<br>
+&nbsp;&nbsp; ▪ [info](https://github.com/SlimeDog/pHD/wiki/Commands-info)<br>
 &nbsp;&nbsp; ▪ [manage](https://github.com/SlimeDog/pHD/wiki/Commands)<br>
 &nbsp;&nbsp; ▪ [set](https://github.com/SlimeDog/pHD/wiki/Commands)<br>
 &nbsp;&nbsp; ▪ [unset](https://github.com/SlimeDog/pHD/wiki/Commands)<br>
