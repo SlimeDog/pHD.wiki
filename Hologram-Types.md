@@ -6,10 +6,10 @@
 
 **pHD** supports four hologram types, with different capabilities, options, and uses.
 
-### ALWAYS
-
 ### NTIMES
 
 ### MCTIME
 
 ### IRLTIME
+
+### ALWAYS
