@@ -15,10 +15,6 @@ The output is paged, showing 10 holograms per page.
 
 * Hologram name
 * Hologram type
-  * ALWAYS
-  * NTIMES
-  * MCTIME
-  * IRLTIME
 
 ### Optional parameters
 
