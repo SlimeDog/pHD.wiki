@@ -5,10 +5,10 @@
 ▪ [Commands](https://github.com/SlimeDog/pHD/wiki/Commands)<br>
 &nbsp;&nbsp; ▫ [list](https://github.com/SlimeDog/pHD/wiki/Commands-list)<br>
 &nbsp;&nbsp; ▫ [info](https://github.com/SlimeDog/pHD/wiki/Commands-info)<br>
-&nbsp;&nbsp; ▫ [manage](https://github.com/SlimeDog/pHD/wiki/Commands-manage)<br>
-&nbsp;&nbsp; ▫ [set](https://github.com/SlimeDog/pHD/wiki/Commands-set)<br>
-&nbsp;&nbsp; ▫ [unset](https://github.com/SlimeDog/pHD/wiki/Commands-unset)<br>
-&nbsp;&nbsp; ▫ [unmanage](https://github.com/SlimeDog/pHD/wiki/Commands-unmanage)<br>
+&nbsp;&nbsp; ▫ [manage](https://github.com/SlimeDog/pHD/wiki/Commands-manage) WIP<br>
+&nbsp;&nbsp; ▫ [set](https://github.com/SlimeDog/pHD/wiki/Commands-set) WIP<br>
+&nbsp;&nbsp; ▫ [unset](https://github.com/SlimeDog/pHD/wiki/Commands-unset) WIP<br>
+&nbsp;&nbsp; ▫ [unmanage](https://github.com/SlimeDog/pHD/wiki/Commands-unmanage) WIP<br>
 &nbsp;&nbsp; ▫ [reload](https://github.com/SlimeDog/pHD/wiki/Commands-reload)<br>
 &nbsp;&nbsp; ▫ [convert](https://github.com/SlimeDog/pHD/wiki/Commands-convert)<br>
 ▪ [Permissions](https://github.com/SlimeDog/pHD/wiki/Commands)<br>
