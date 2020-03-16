@@ -9,8 +9,6 @@ All **pHD** messages may be localized. Message changes take effect on plugin rel
 
 Supported data storage modes include SQLITE (default) and YAML. Conversion between storage types is supported.
 
-Anonymous **bStats** metrics are enabled by default. They may be disabled, but we appreciate the usage statistics, and hope that you will leave them enabled.  
-
 ***
 
 ### Version Support
@@ -18,14 +16,12 @@ Anonymous **bStats** metrics are enabled by default. They may be disabled, but w
 
 **pHD** may or may not work on previous Spigot releases or non-Spigot variants. Our team supports only certified releases.
 
-<!--
-### Configuration
-* config.yml
-* messages.yml
-* Data storage types
-  * SQLITE
-  * YAML
+***
 
+### Metrics
+Anonymous **bStats** metrics are enabled by default. They may be disabled, but we appreciate the usage statistics, and hope that you will leave them enabled.  
+
+<!--
 ### Hologram Management
 * Types
   * ALWAYS
@@ -41,8 +37,4 @@ Anonymous **bStats** metrics are enabled by default. They may be disabled, but w
 ### Tutorials
 [UNDER CONSTRUCTION]
 
-## pHD ▪ An intelligent manager for HolographicDisplays
-![pHD ▪ An intelligent manager for HolographicDisplays](https://user-images.githubusercontent.com/17748923/76725029-26697200-670a-11ea-8e70-fa6c13dd206f.png)
-![pHD-wiki](https://user-images.githubusercontent.com/17748923/76709380-8a187e80-66bb-11ea-9067-6d6905d91d91.png)
-![pHD-overview](https://user-images.githubusercontent.com/17748923/76724657-f2da1800-6708-11ea-92ce-56974eb35868.png)
 -->
