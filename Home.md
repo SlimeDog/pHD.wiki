@@ -1,7 +1,9 @@
 ![pHD ▪ An intelligent manager for HolographicDisplays](https://user-images.githubusercontent.com/17748923/76725878-c7592c80-670c-11ea-85ca-039a78baa3f1.png)
 
 ### Overview
-**pHD** manages the display of holograms defined by **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)**. **pHD** does not modify the content of the holograms themselves.
+**pHD** manages the display of holograms defined by **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)**,
+giving greater control over activation, timing, and permissions.
+**pHD** does not modify the content of the holograms themselves.
 
 **HolographicDisplays** shows a hologram whenever a player is within view distance, without restriction. **pHD** manages restrictions based on a combination of display types and options. Display types include number of views, MC time of day, and IRL time of day. Display options include view duration, acquisition distance, and permissions. Multiple types and options may be associated with any hologram. See [Hologram Types](https://github.com/SlimeDog/pHD/wiki/Hologram-Types) for more details.
 
