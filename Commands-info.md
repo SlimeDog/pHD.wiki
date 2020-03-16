@@ -26,8 +26,14 @@ The output is paged, showing 10 holograms per page.
 
 ### Output
 
-* Hologram name
-* Hologram type
+* Name
+* World
+* Type
+* Duration (seconds)
+* Activation distance (blocks)
+* Permission requirement (may be empty)
+* Type-specific information
+* List of players for NTIMES type, with number of times shown
 
 ### Examples
 
