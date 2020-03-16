@@ -14,6 +14,6 @@ Initial installation should always be performed first on a test server, in order
   * Start the server to generate the default configuration and message files.
   * Stop the server.
 * Edit the configuration file to suit your needs. If configuration changes are listed in the release documentation, make appropriate changes to the existing configuration file. See [Configuration](https://github.com/SlimeDog/pHD/wiki/Configuration).
-* Edit the messages file to change any messages you choose, or localize to a different language. If message changes are listed in the release documentation, make appropriate changes to existing the messages file. See [Localization](https://github.com/SlimeDog/pHD/wiki/Localization).
+* Edit the messages file to change any messages you choose, or localize to a different language. If message changes are listed in the release documentation, make appropriate changes to the existing messages file. See [Localization](https://github.com/SlimeDog/pHD/wiki/Localization).
 * Start the server.
 * Enjoy your hologram management capabilities!
