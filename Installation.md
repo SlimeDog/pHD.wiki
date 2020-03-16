@@ -9,8 +9,8 @@ Initial installation should always be performed first on a test server, in order
 * Download the latest **pHD** jar file.
 * Stop the server.
 * Remove any previous **pHD** jar file.
-* Move the new **pHD** jar file to the <u>_plugins/_</u> directory.
-* If the first deployment
+* Move the new **pHD** jar file into the <u>_plugins/_</u> directory.
+* If the first **pHD** install
   * Start the server to generate the default configuration and message files.
   * Stop the server.
 * Edit the configuration file to suit your needs. If configuration changes are listed in the release documentation, make appropriate changes to the existing configuration file. See [Configuration](https://github.com/SlimeDog/pHD/wiki/Configuration).
