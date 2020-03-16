@@ -3,3 +3,5 @@
 ### Features
 
 [UNDER CONSTRUCTION]
+
+Explain the various hologram types, with examples of how they might be used.
