@@ -8,7 +8,7 @@ Any message may be changed to reflect your locale, preferences, and server style
 
 [Standard format and color codes](https://minecraft.gamepedia.com/Formatting_codes) may be used.
 
-**Recommendation**: Save a backup of the messages file before you change it.
+**Recommendation**: Save a backup of the file before you change it.
 
 ### How to
 
