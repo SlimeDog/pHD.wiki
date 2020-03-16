@@ -16,7 +16,7 @@ Players have no permissions by default; all permissions default to <b>OP</b>.
 <tr><td><a href="https://github.com/SlimeDog/pHD/wiki/Commands-unset">phd unset</a></td>      <td>Unset attributes of a managed hologram</td>      <td>phd.unset</td></tr>
 <tr><td><a href="https://github.com/SlimeDog/pHD/wiki/Commands-unmanage">phd unmanage</a></td>   <td>Unmanage a hologram</td>                         <td>phd.unmanage</td></tr>
 <tr><td><a href="https://github.com/SlimeDog/pHD/wiki/Commands-reload">phd reload</a></td>     <td>Reload configuration, messages, and data</td>    <td>phd.reload</td></tr>
-<tr><td><a href="https://github.com/SlimeDog/pHD/wiki/Commands-convert">phd convert</a></td>    <td>Convert data among storage methods</td>          <td>phd.convert</td></tr>
+<tr><td><a href="https://github.com/SlimeDog/pHD/wiki/Commands-convert">phd convert</a></td>    <td>Convert data among storage types</td>          <td>phd.convert</td></tr>
 </table>
 Tab-completion is implemented for all commands,
 including
