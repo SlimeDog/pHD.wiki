@@ -14,7 +14,9 @@ Supported data storage modes include SQLITE (default) and YAML. Conversion betwe
 ### Version Support
 **pHD 1.0.x** is certified for **Spigot** **1.13.2**, **1.14.4**, and **1.15.2**; with **[HolographicDisplays 2.4.1](https://dev.bukkit.org/projects/holographic-displays/files)**.
 
-**pHD** may or may not work on previous Spigot releases or non-Spigot variants. Only certified Spigot releases are supported.
+**pHD** may or may not work on previous Spigot releases or non-Spigot variants.
+
+Only certified Spigot releases are supported.
 
 ***
 
