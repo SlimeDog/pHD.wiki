@@ -3,7 +3,7 @@
 ### Commands: set
 
 ```
-/phd set <hologram> <type> <option(s)>
+/phd set <hologram> <type> <option ...>
 ```
 
 ### Description
@@ -18,6 +18,10 @@ Multiple options may be set simultaneously; at least one option must be specifie
 * option(s)
 
 Tab-completion is available for all required parameters.
+
+### Options
+
+See [Hologram Types](https://github.com/SlimeDog/pHD/wiki/Hologram-Types) for the recognized options.
 
 ### Output
 
