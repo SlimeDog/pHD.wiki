@@ -58,3 +58,7 @@ Holograms (holograms 11-12, page 2/2):
 hologram_K ALWAYS
 hologram_L NTIMES
 ```
+
+### Localization
+
+Messages may be localized. See [Localization](https://github.com/SlimeDog/pHD/wiki/Localization).
