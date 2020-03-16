@@ -10,7 +10,7 @@ The configuration options may be changed to reflect your preferences
 <tr><td> defaults.activation-distance </td><td> 20 </td><td> The distance at which a hologram may be seen, in blocks. </td></tr>
 <tr><td> defaults.show-time </td><td> 15 </td><td> The time a hologram will be displayed, in seconds. </td></tr>
 <tr><td> save-frequency </td><td> 60 </td><td> For NTIMES holograms, how frequently player view data are saved to the database, in seconds. The data should not be saved too frequently, for performance reasons.</td></tr>
-<tr><td> storage-type </td><td> SQLITE </td><td> Data storage may be either SQLITE or YAML. SQLITE performs better, so is the default. </td></tr>
+<tr><td> storage-type </td><td> SQLITE </td><td> Data storage may be either SQLITE or YAML. SQLITE will provide better performance on larger installations. </td></tr>
 <tr><td> check-for-updates </td><td> true </td><td> If you do not want available updates announced in the console log, you may disable it. </td></tr>
 <tr><td> enable-metrics </td><td> true </td><td> By default, the plugins collects and transmits anonymous statistics to bstats.org. Data collection may be disabled here, or generally in the bStats/config.yml.</td></tr>
 </table>
