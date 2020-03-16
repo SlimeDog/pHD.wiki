@@ -9,7 +9,7 @@
 &nbsp;&nbsp; ▫ [manage](https://github.com/SlimeDog/pHD/wiki/Commands-manage) WIP<br>
 &nbsp;&nbsp; ▫ [set](https://github.com/SlimeDog/pHD/wiki/Commands-set) WIP<br>
 &nbsp;&nbsp; ▫ [unset](https://github.com/SlimeDog/pHD/wiki/Commands-unset) WIP<br>
-&nbsp;&nbsp; ▫ [unmanage](https://github.com/SlimeDog/pHD/wiki/Commands-unmanage) WIP<br>
+&nbsp;&nbsp; ▫ [unmanage](https://github.com/SlimeDog/pHD/wiki/Commands-unmanage)<br>
 &nbsp;&nbsp; ▫ [reload](https://github.com/SlimeDog/pHD/wiki/Commands-reload)<br>
 &nbsp;&nbsp; ▫ [convert](https://github.com/SlimeDog/pHD/wiki/Commands-convert)<br>
 ▪ [Permissions](https://github.com/SlimeDog/pHD/wiki/Commands)<br>
