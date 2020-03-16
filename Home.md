@@ -18,7 +18,7 @@ Supported data storage types include SQLITE (default) and YAML. Conversion betwe
 
 **pHD** may or may not work on previous Spigot releases or non-Spigot variants.
 
-HolographicDisplays 2.3.2 and 2.4.0 should work, if compatible with your Spigot release, but only 2.4.1 has been certified.
+**HolographicDisplays** 2.3.2 and 2.4.0 should work, if compatible with the Spigot release, but only 2.4.1 has been certified.
 
 Only certified releases are supported.
 
@@ -26,21 +26,3 @@ Only certified releases are supported.
 
 ### Metrics
 Anonymous **bStats** metrics are enabled by default. They may be disabled in the configuration. We appreciate the usage statistics, and hope that you will leave them enabled.  
-
-<!--
-### Hologram Management
-* Types
-  * ALWAYS
-  * NTIMES
-  * MCTIME
-  * IRLTIME
-* Options
-  * acquisition distance
-  * display time
-  * permissions
-  * time of day
-
-### Tutorials
-[UNDER CONSTRUCTION]
-
--->
