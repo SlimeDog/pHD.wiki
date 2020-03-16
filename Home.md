@@ -1,5 +1,6 @@
 ![pHD ▪ An intelligent manager for HolographicDisplays](https://user-images.githubusercontent.com/17748923/76725878-c7592c80-670c-11ea-85ca-039a78baa3f1.png)
-## Overview & Features
+
+### Overview & Features
 **pHD** manages the display of holograms defined by **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)**. Display options include duration, acquisition distance, time of day, and permissions. **pHD** does not modify the content of the holograms themselves.
 
 All **pHD** commands are accessible at the console, and in-game with appropriate permissions (default OP). Tab-completion is supported for all commands.
@@ -9,6 +10,12 @@ All **pHD** messages may be localized. Message changes take effect on plugin rel
 Supported data storage modes include SQLITE (default) and YAML. Conversion between storage types is supported.
 
 Anonymous **bStats** metrics are enabled by default. They may be disabled, but we appreciate the usage statistics, and hope that you will leave them enabled.  
+
+***
+
+### Versions
+**pHD** is certified for Spigot 1.13.2, 1.14.4, and 1.15.2.
+**pHD** may or may not work on previous Spigot releases or non-Spigot variants. Our team will support only the certified releases.
 
 <!--
 ### Configuration
