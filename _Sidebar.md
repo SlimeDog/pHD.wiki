@@ -6,7 +6,7 @@
 ▪ [Commands](https://github.com/SlimeDog/pHD/wiki/Commands)<br>
 &nbsp;&nbsp; ▫ [list](https://github.com/SlimeDog/pHD/wiki/Commands-list)<br>
 &nbsp;&nbsp; ▫ [info](https://github.com/SlimeDog/pHD/wiki/Commands-info)<br>
-&nbsp;&nbsp; ▫ [manage](https://github.com/SlimeDog/pHD/wiki/Commands-manage) WIP<br>
+&nbsp;&nbsp; ▫ [manage](https://github.com/SlimeDog/pHD/wiki/Commands-manage)<br>
 &nbsp;&nbsp; ▫ [set](https://github.com/SlimeDog/pHD/wiki/Commands-set)<br>
 &nbsp;&nbsp; ▫ [unset](https://github.com/SlimeDog/pHD/wiki/Commands-unset)<br>
 &nbsp;&nbsp; ▫ [unmanage](https://github.com/SlimeDog/pHD/wiki/Commands-unmanage)<br>
