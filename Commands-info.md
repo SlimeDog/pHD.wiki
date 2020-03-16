@@ -16,6 +16,8 @@ The output is paged, showing 10 holograms per page.
 * Hologram name
 * Hologram type
 
+Tab-completion is available for all required parameters.
+
 ### Optional parameters
 
 * Page number
