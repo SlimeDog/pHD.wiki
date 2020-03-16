@@ -3,3 +3,4 @@
 ▪ [Configuration](https://github.com/SlimeDog/pHD/wiki/Configuration)<br>
 ▪ [Localization](https://github.com/SlimeDog/pHD/wiki/Localization)<br>
 ▪ [Commands](https://github.com/SlimeDog/pHD/wiki/Commands)<br>
+▪ [Support](https://github.com/SlimeDog/pHD/wiki/Support)<br>
