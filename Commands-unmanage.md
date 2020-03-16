@@ -24,15 +24,13 @@ Success or failure
 ### Examples
 
 ```
-/phd unmanage SQLITE YAML
-Started converting from SQLITE to YAML
-Done converting from SQLITE to YAML
+/phd unmanage hologram_A ALWAYS
+Unmanaged hologram hologram_A of type ALWAYS
 ```
 
 ```
-/phd unmanage YAML SQLITE
-Started converting from YAML to SQLITE
-Done converting from YAML to SQLITE
+/phd unmanage hologram_B NTIMES
+Unmanaged hologram hologram_B of type NTIMES
 ```
 
 ### Localization
