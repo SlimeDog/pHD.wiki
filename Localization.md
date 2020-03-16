@@ -2,7 +2,9 @@
 
 ### Localization
 
-Any message may be changed to reflect your preferences and server style. 
+The current default messages file may be found on [GitHub](https://github.com/SlimeDog/pHD/blob/master/src/main/resources/messages.yml).
+
+Any message may be changed to reflect your locale, preferences, and server style. Multiple language files are not supported.
 
 [Standard format and color codes](https://minecraft.gamepedia.com/Formatting_codes) may be used.
 
