@@ -83,3 +83,7 @@ TypeInfo: Show times: 3; Shown to (players 11-12, page 2/2):
 player_K: 3
 player_L: 2
 ```
+
+### Errors
+
+Error messages may be localized. See [Localization](https://github.com/SlimeDog/pHD/wiki/Localization).
