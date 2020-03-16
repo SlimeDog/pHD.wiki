@@ -17,7 +17,7 @@ Multiple options may be set simultaneously; at least one option must be specifie
 * type
 * option(s)
 
-Tab-completion is available for all required parameters.
+Tab-completion is available for all required parameters, and will list only legal options.
 
 ### Options
 
