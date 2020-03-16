@@ -23,8 +23,8 @@ None
 
 ### Output
 
-* Hologram name
-* Hologram type
+* Name
+* Type
 
 ### Examples
 
