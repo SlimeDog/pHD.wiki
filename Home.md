@@ -7,7 +7,7 @@ All **pHD** commands are accessible at the console, and in-game with appropriate
 
 All **pHD** messages may be localized. Message changes take effect on plugin reload or server restart.
 
-Supported data storage modes include SQLITE (default) and YAML. Conversion between storage types is supported.
+Supported data storage types include SQLITE (default) and YAML. Conversion between storage types is supported.
 
 ***
 
@@ -16,7 +16,7 @@ Supported data storage modes include SQLITE (default) and YAML. Conversion betwe
 
 **pHD** may or may not work on previous Spigot releases or non-Spigot variants.
 
-HolographicDisplays 2.3.2 and 2.4.1 should work, if compatible with your Spigot version, but only 2.4.1 has been certified.
+HolographicDisplays 2.3.2 and 2.4.1 should work, if compatible with your Spigot release, but only 2.4.1 has been certified.
 
 Only certified releases are supported.
 
