@@ -26,6 +26,8 @@ None
 * Name
 * Type
 
+In-game, the next-page command is clickable.
+
 ### Examples
 
 ```
