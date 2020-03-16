@@ -81,6 +81,6 @@ player_K: 3
 player_L: 2
 ```
 
-### Errors
+### Localization
 
-Error messages may be localized. See [Localization](https://github.com/SlimeDog/pHD/wiki/Localization).
+Messages may be localized. See [Localization](https://github.com/SlimeDog/pHD/wiki/Localization).
