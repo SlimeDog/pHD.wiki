@@ -11,7 +11,7 @@ Initial installation should always be performed first on a test server, in order
 * Move the new **pHD** jar file to the plugins/ directory.
 * Start the server.
 * Stop the server.
-* Edit the configuration file to suit your needs. If configuration changes are listed in the Release Notes, make appropriate changes to the existing configuration file. See Configuration.
-* Edit the messages file to change any messages you choose, or localize to a different language. If message changes are listed in the Release Notes, make appropriate changes to existing messages file. See Localization.
+* Edit the configuration file to suit your needs. If configuration changes are listed in the Release Notes, make appropriate changes to the existing configuration file. See [Configuration](https://github.com/SlimeDog/pHD/wiki/Configuration).
+* Edit the messages file to change any messages you choose, or localize to a different language. If message changes are listed in the Release Notes, make appropriate changes to existing messages file. See [Localization](https://github.com/SlimeDog/pHD/wiki/Localization).
 * Start the server.
 * Enjoy your hologram management capabilities!
