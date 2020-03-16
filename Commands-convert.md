@@ -2,9 +2,16 @@
 
 ### Commands: convert
 
+```
+/phd convert <sourceStorageType> <targetStorageType>
+```
+
 ### Description
 
 The **convert** copies data between storage types.
+SQLITE and YAML storage types are supported.
+
+The database file for the sourceStorageType must exist.
 
 ### Required parameters
 
