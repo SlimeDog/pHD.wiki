@@ -6,10 +6,10 @@ Initial installation should always be performed first on a test server, in order
 * Verify that your server is running a compatible version of Spigot. See [Version Support](https://github.com/SlimeDog/pHD/wiki#version-support).
 * Update [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays/files) to a compatible version. See [Version Support](https://github.com/SlimeDog/pHD/wiki#version-support).
 * Review the release documentation to identify configuration or message changes.
-* Download the latest **pHD** release.
+* Download the latest **pHD** jar file.
 * Stop the server.
 * Remove any previous **pHD** jar file.
-* Move the new **pHD** jar file to the _plugins/_ directory.
+* Move the new **pHD** jar file to the <u>_plugins/_</u> directory.
 * If the first deployment
   * Start the server to generate the default configuration and message files.
   * Stop the server.
