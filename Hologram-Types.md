@@ -4,4 +4,4 @@
 
 [UNDER CONSTRUCTION]
 
-Explain the various hologram types, with examples of how they might be used.
+Explain the various hologram types, with options and examples of how they might be used.
