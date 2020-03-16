@@ -2,4 +2,59 @@
 
 ### Commands: list
 
-[UNDER CONSTRUCTION]
+```
+/phd list [page]
+```
+
+### Description
+
+The **list** command displays a list of **pHD**-managed holograms.
+The output is paged, showing 10 holograms per page.
+
+<!--
+### Required parameters
+
+None
+-->
+
+### Optional parameters
+
+* Page number
+
+### Output
+
+* Hologram name
+* Hologram type
+
+### Examples
+
+```
+/phd list
+Holograms (holograms 1-3, page 1/1):
+hologram_A ALWAYS
+hologram_B NTIMES
+hologram_C NTIMES
+```
+
+```
+/phd list
+Holograms (holograms 1-10, page 1/1):
+hologram_A ALWAYS
+hologram_B NTIMES
+hologram_C ALWAYS
+hologram_D ALWAYS
+hologram_E NTIMES
+hologram_F MCTIME
+hologram_G ALWAYS
+hologram_H ALWAYS
+hologram_I IRLTIME
+hologram_J NTIMES
+TIP: See the next page with /phd list 2
+```
+
+```
+/phd list 2
+Holograms (holograms 11-12, page 2/2):
+hologram_K ALWAYS
+hologram_L NTIMES
+```
