@@ -2,14 +2,15 @@
 
 ### Localization
 
-The default messages should be fine to get started, but any message can be changed to reflect your preferences. 
+Any message may be changed to reflect your preferences and server style. 
 
 [Standard format and color codes](https://minecraft.gamepedia.com/Formatting_codes) may be used.
 
-Recommended: Save a backup of the messages file before you change it.
+**Recommendation**: Save a backup of the messages file before you change it.
 
-How to:
+### How to
+
 * Edit <u>_plugins/pHD/messages.yml_</u> to suit your preferences.
-* Reload the plugin or restart the server.
+* Reload **pHD** or restart the server.
 
 The messages file must contain [valid YAML](http://www.yamllint.com).
