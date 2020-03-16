@@ -13,7 +13,7 @@ Anonymous **bStats** metrics are enabled by default. They may be disabled, but w
 
 ***
 
-### Versions
+### Version Support
 **pHD** is certified for Spigot 1.13.2, 1.14.4, and 1.15.2.
 **pHD** may or may not work on previous Spigot releases or non-Spigot variants. Our team will support only the certified releases.
 
