@@ -18,7 +18,7 @@ As a special case, a playercount for an NTIMES hologram may be reset to 0.
 * type
 * option(s)
 
-Tab-completion is available for all required parameters, and will list only the legal options.
+Tab-completion is available for all required parameters, and will list only legal options.
 
 ### Output
 
