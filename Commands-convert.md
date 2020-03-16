@@ -2,14 +2,43 @@
 
 ### Commands: convert
 
-The storage type may be changed by the following procedure:
+### Description
 
-* Execute the command phd convert <sourceStorageType> <targetStorageType>
-* Tab-completion is available.
+The **convert** copies data between storage types.
+
+### Required parameters
+
+* sourceStorageType
+* targetStorageType
+
+### Output
+
+Success or failure
+
+### How to
+
+* Execute the command
 * Verify that the newly-created target data are consistent with the source data.
 * Use sqlite3 (or equivalent) to view SQLITE data.
 * Use a file reader to review YAML data.
 * Edit plugins/pHD/config.yml to change storage-type.
 * Legal values are SQLITE and YAML.
 * Execute the command phd reload
-* Of course, data should be backed up, and the procedure should be tested and verified, before application to a production server.
+
+
+**Recommendation**: Backup the data, and test the procedure in a non-production environment, before executing on a production server.
+
+### Examples
+
+```
+/phd convert
+
+```
+
+```
+/phd convert
+```
+
+### Localization
+
+Messages may be localized. See [Localization](https://github.com/SlimeDog/pHD/wiki/Localization).
