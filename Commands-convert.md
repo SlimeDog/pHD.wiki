@@ -39,10 +39,14 @@ Success or failure
 
 ```
 /phd convert SQLITE YAML
+Started converting from SQLITE to YAML
+Done converting from SQLITE to YAML
 ```
 
 ```
 /phd convert YAML SQLITE
+Started converting from YAML to SQLITE
+Done converting from YAML to SQLITE
 ```
 
 ### Localization
