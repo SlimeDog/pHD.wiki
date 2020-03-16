@@ -4,4 +4,12 @@
 
 [UNDER CONSTRUCTION]
 
-Explain the various hologram types, with options and examples of how they might be used.
+**pHD** supports four hologram types, with different capabilities, options, and uses.
+
+### ALWAYS
+
+### NTIMES
+
+### MCTIME
+
+### IRLTIME
