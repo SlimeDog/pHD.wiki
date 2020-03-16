@@ -2,6 +2,7 @@
 
 ### Overview
 **pHD** manages the display of holograms defined by **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)**. Display options include duration, acquisition distance, time of day, and permissions. **pHD** does not modify the content of the holograms themselves.
+See [Hologram Types](https://github.com/SlimeDog/pHD/wiki/Hologram-Types) for more details.
 
 All **pHD** commands are accessible at the console, and in-game with appropriate permissions (default OP). Tab-completion is supported for all commands.
 
