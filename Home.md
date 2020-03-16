@@ -16,7 +16,7 @@ Anonymous **bStats** metrics are enabled by default. They may be disabled, but w
 ### Version Support
 **pHD 1.0.x** is certified for **Spigot** **1.13.2**, **1.14.4**, and **1.15.2**; with **[HolographicDisplays 2.4.1](https://dev.bukkit.org/projects/holographic-displays/files)**.
 
-**pHD** may or may not work on previous Spigot releases or non-Spigot variants. Our team supports only the certified releases.
+**pHD** may or may not work on previous Spigot releases or non-Spigot variants. Our team supports only certified releases.
 
 <!--
 ### Configuration
@@ -37,17 +37,6 @@ Anonymous **bStats** metrics are enabled by default. They may be disabled, but w
   * display time
   * permissions
   * time of day
-
-### Commands & Permissions
-* phd help
-* phd list
-* phd info
-* phd manage
-* phd set
-* phd unset
-* phd unmanage
-* phd convert
-* phd reload
 
 ### Tutorials
 [UNDER CONSTRUCTION]
