@@ -31,22 +31,19 @@ Tab-completion is available for all required parameters.
 * Activation distance (blocks)
 * Permission requirement (may be empty)
 * Type-specific information
-* List of players for NTIMES type, with number of times shown
+* List of players and number of times shown, for NTIMES type
 
 ### Examples
 
 ```
-/phd info hologram_B NTIMES
-Hologram 'hologram_B':
+/phd info hologram_A ALWAYS
+Hologram 'hologram_A':
 World: world
-Type:NTIMES
+Type:ALWAYS
 ShowTime:15s
 ActivationDistance:20.00
-Permission:
-TypeInfo: Show times: 3; Shown to (players 1-3, page 1/1): 
-player_A: 1
-player_B: 3
-player_C: 1
+Permission:multiverse.portal.access.world
+TypeInfo: Always shown
 ```
 
 ```
