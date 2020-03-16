@@ -2,4 +2,44 @@
 
 ### Commands: set
 
-[UNDER CONSTRUCTION]
+```
+/phd set <hologram> <type> <option(s)>
+```
+
+### Description
+
+The **set** sets (or resets) the specified options for a **pHD** hologram.
+Multiple options may be set simultaneously; at least one option must be specified.
+
+### Required parameters
+
+* hologram
+* type
+* option(s)
+
+Tab-completion is available for all required parameters.
+
+### Output
+
+Success or failure
+
+### Examples
+
+```
+/phd set hologram_A ALWAYS permission multiverse.portal.access.lobby_whitedog
+Set new values for hologram hologram_A of type ALWAYS: permission=multiverse.portal.access.lobby_whitedog
+```
+
+```
+/phd set hologram_B ALWAYS distance 25 seconds 30
+Set new values for hologram hologram_B of type ALWAYS: seconds=30, distance=25
+```
+
+```
+/phd set hologram_C NTIMES times 5
+Set new values for hologram hologram_C of type NTIMES: times=5
+```
+
+### Localization
+
+Messages may be localized. See [Localization](https://github.com/SlimeDog/pHD/wiki/Localization).
