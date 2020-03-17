@@ -1,11 +1,11 @@
 ![pHD ▪ An intelligent manager for HolographicDisplays](https://user-images.githubusercontent.com/17748923/76725878-c7592c80-670c-11ea-85ca-039a78baa3f1.png)
 
 ### Overview
-**pHD** manages the display of holograms defined by **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)**,
-giving greater control over activation, timing, and permissions.
+**pHD** manages the display of holograms defined by **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)**.
+It adds fine control over display activation and duration, plus permission-based restriction.
 **pHD** does not modify the content of the holograms themselves.
 
-**HolographicDisplays** shows a hologram whenever a player is within view distance, without restriction. **pHD** manages restrictions based on a combination of display types and options. Display types include number of views, MC time of day, and IRL time of day. Display options include view duration, acquisition distance, and permissions. Multiple types and options may be associated with any hologram. See [Types & Options](https://github.com/SlimeDog/pHD/wiki/Types-&-Options) for more details.
+Vanilla **HolographicDisplays** simply displays a hologram whenever a player is within view distance. **pHD** manages activation based on a combination of display types and options. Types include per-player limitation on the number of views, and activation at specific MC or IRL times of day. Options include the activation duration, acquisition distance, and permissions restriction. Multiple types and options may be associated with any hologram. See [Types & Options](https://github.com/SlimeDog/pHD/wiki/Types-&-Options) for more details.
 
 All **pHD** commands are accessible at the console, and in-game with appropriate permissions (default OP). Tab-completion is supported for all commands.
 
@@ -21,7 +21,7 @@ Supported data storage types include SQLITE (default) and YAML. Conversion betwe
 
 **pHD** may or may not work on previous Spigot releases or non-Spigot variants.
 
-**HolographicDisplays 2.3.2** and **HolographicDisplays 2.4.0** should work, if compatible with the Spigot release, but only **HolographicDisplays 2.4.1** has been certified.
+**HolographicDisplays 2.3.2** and **HolographicDisplays 2.4.0** should work, with compatible Spigot releases, but only **HolographicDisplays 2.4.1** has been certified.
 
 Only certified releases are supported.
 
