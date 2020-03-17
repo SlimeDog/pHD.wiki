@@ -1,5 +1,5 @@
 ▪ [Overview](https://github.com/SlimeDog/pHD/wiki/)<br>
-▪ [Types & Options](https://github.com/SlimeDog/pHD/wiki/Hologram-Types)<br>
+▪ [Types & Options](https://github.com/SlimeDog/pHD/wiki/Types-&-Options)<br>
 ▪ [Installation](https://github.com/SlimeDog/pHD/wiki/Installation)<br>
 ▪ [Configuration](https://github.com/SlimeDog/pHD/wiki/Configuration)<br>
 ▪ [Localization](https://github.com/SlimeDog/pHD/wiki/Localization)<br>
