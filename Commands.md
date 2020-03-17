@@ -21,4 +21,4 @@ Players have no permissions by default; all permissions default to <b>OP</b>.
 Tab-completion is implemented for all commands,
 including
 <a href="https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/"><span class="plugin">LuckPerms</span></a>
-permissions for the <b>set</b> subcommand.
+permissions for the <b>set</b> command.
