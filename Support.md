@@ -44,11 +44,11 @@ please open an issue on [GitHub](https://github.com/SlimeDog/pHD/issues/). Inclu
 
 ***
 
-### A word (or two) about Reviews
+### A word or two about Reviews
 
 We love reviews. But please, please, please ...
 
-Do not post issues in reviews.
+Do not post questions or bug reports in reviews.
 If you have questions about **pHD**, or issues using **pHD**,
 please open a discussion or an issue <u>_before_</u> leaving a review.
 We are active on the Discussion forum and on GitHub,
