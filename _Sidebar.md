@@ -12,6 +12,5 @@
 &nbsp;&nbsp; ▫ [unmanage](https://github.com/SlimeDog/pHD/wiki/Commands-unmanage)<br>
 &nbsp;&nbsp; ▫ [reload](https://github.com/SlimeDog/pHD/wiki/Commands-reload)<br>
 &nbsp;&nbsp; ▫ [convert](https://github.com/SlimeDog/pHD/wiki/Commands-convert)<br>
-▪ [Permissions](https://github.com/SlimeDog/pHD/wiki/Commands)<br>
 ▪ [Support](https://github.com/SlimeDog/pHD/wiki/Support)<br>
 ▪ [FAQ](https://github.com/SlimeDog/pHD/wiki/FAQ)<br>
