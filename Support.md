@@ -4,7 +4,7 @@
 
 Free support for **pHD** is offered by our team and other members of the community.
 
-### Help understanding features, installing, and configuring **pHD**
+### Help understanding features, installation, and configuration
 
 Please seek help in the following places.
 
