@@ -13,6 +13,8 @@ Please seek help in the following places.
 Please make use of the resources available here on GitHub.
 The wiki includes extensive documentation.
 Most things are covered and explained here.
+New questions are added to the FAQs when appropriate,
+or incorporated directly into the existing documentation.
 
 Please do not be offended if we respond to a question by linking back here.
 It gets really boring answering the same questions over and over,
