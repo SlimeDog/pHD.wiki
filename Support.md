@@ -2,17 +2,55 @@
 
 ### Support ▪ Questions, Bugs, Issues, Reviews
 
-First, read the wiki.
+Free support for **pHD** is offered by our team and other members of the community.
 
-If you have a question about configuration, usage, or any other topic, please read the wiki. Many questions are addressed there, including previously-asked questions.
+### Help understanding features, installing, and configuring **pHD**
 
-If your issue is not addressed on the wiki, please post a message on the Discussion forum. We monitor the forum actively, and we will respond as soon as humanly possible (please understand that we sleep sometimes).
+Please seek help in the following places.
 
-Please do not post console logs in the Discussion forum. If you want to file a bug report or feature request, please open an issue on [GitHub](https://github.com/SlimeDog/pHD/issues/). Include
+#### ▪ Wiki
+
+Please make use of the resources available here on GitHub.
+The wiki includes extensive documentation.
+Most things are covered and explained here.
+
+Please do not be offended if we respond to a question by linking back here.
+It gets really boring answering the same questions over and over,
+when the answers are easy to find here.
+
+Please read through the Installation and Configuration guide, the FAQs,
+and any other sections which are relevant to your question before seeking support elsewhere.
+
+#### ▪ Discussion Forum
+
+If your issue is not addressed on the wiki,
+please post a message on the SpigotMC **pHD** Discussion forum.
+We monitor the forum actively,
+and we will respond as soon as humanly possible (please understand that we sleep sometimes).
+
+Please do not post console logs in the Discussion forum.
+
+#### ▪ Bug Reports and Issues
+
+If you want to file a bug report or feature request,
+please open an issue on [GitHub](https://github.com/SlimeDog/pHD/issues/). Include
 
 * the Spigot version
 * the **pHD** version
 * any changes to the configuration (different from the defaults)
 * any **pHD**-related messages from the console/log or in-game, especially ERROR or WARN messages
 
-And please, please, please: Do not post issues in reviews. If you have questions about the plugin, or issues using the plugin, please open a discussion or an issue before leaving a review. We are here to help, and we will make it right as quickly as possible. Issues posted in reviews will be cheerfully ignored (without response, so that you can replace them with more positive reviews after the issues are resolved).
+***
+
+### A word (or two) about Reviews
+
+We love reviews. But please, please, please ...
+
+Do not post issues in reviews.
+If you have questions about **pHD**, or issues using **pHD**,
+please open a discussion or an issue <u>_before_</u> leaving a review.
+We are active on the Discussion forum and on GitHub,
+we would like to help, and we will make it right as quickly as possible.
+
+Issues posted in reviews will be ignored
+(without response, so that you can replace them with more positive reviews after the issues are resolved).
