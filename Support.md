@@ -51,8 +51,9 @@ We love reviews. But please, please, please ...
 Do not post questions or bug reports in reviews.
 If you have questions about **pHD**, or issues using **pHD**,
 please open a discussion or an issue <u>_before_</u> leaving a review.
+Give us a chance to help.
 We are active on the Discussion forum and on GitHub,
-we would like to help, and we will make it right as quickly as possible.
+and we will make it right as quickly as possible.
 
 Issues posted in reviews will be ignored
 (without response, so that you can replace them with more positive reviews after the issues are resolved).
