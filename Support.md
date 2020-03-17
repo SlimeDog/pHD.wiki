@@ -8,7 +8,7 @@ Free support for **pHD** is offered by our team and other members of the communi
 
 Please seek help in the following places.
 
-#### ▪ Wiki
+#### ▪ The Wiki
 
 Please make use of the resources available here on GitHub.
 The wiki includes extensive documentation.
