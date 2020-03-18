@@ -18,6 +18,7 @@ Multiple options may be set simultaneously; at least one option must be specifie
 * option(s)
 
 Tab-completion is available for all required parameters, and will list only legal options.
+If **LuckPerms** (5.0 or higher) is installed, tab-completion is available for permissions.
 
 ### Options
 
