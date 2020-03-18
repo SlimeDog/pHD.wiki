@@ -19,7 +19,7 @@ After management is initiated, additional options may be set with the [set](http
 * option(s)
 
 Tab-completion is available for all required parameters, and will list only legal options.
-If **LuckPerms** (5.0 or higher) is installed, tab-completion is supported for permissions.
+If **LuckPerms** (5.0 or higher) is installed, tab-completion is available for permissions.
 
 ### Options
 
