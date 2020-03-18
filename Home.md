@@ -31,4 +31,7 @@ Only certified releases are supported.
 ***
 
 ### Metrics
-Anonymous **bStats** metrics are enabled by default. They may be disabled in the configuration. We appreciate the usage statistics, and hope that you will leave them enabled.  
+Anonymous **bStats** metrics are enabled by default.
+They may be disabled in the configuration.
+We appreciate the usage statistics, and hope that you will leave them enabled.
+All information may be publicly viewed on **[bStats](https://bstats.org/plugin/bukkit/pHD/)**.
