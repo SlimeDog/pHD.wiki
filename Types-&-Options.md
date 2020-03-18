@@ -27,7 +27,7 @@ Display is always subject to the optional restrictions, listed below. For exampl
 phd manage hologram_A ALWAYS distance 5
 ```
 Display hologram_A whenever the player moves within 5 blocks of it.
-Use case: Create a secret hologram that is viewable only when every near to it.
+Use case: Create a secret hologram that is viewable only when very near to it.
 This is similar to a standard hologram, but with the view distance reduced to 5 blocks.
 
 ```
