@@ -26,7 +26,7 @@ Based on _ad hoc_ usage,
 
 **HolographicDisplays 2.3.2** and **HolographicDisplays 2.4.0** should work, with compatible Spigot releases, but only **HolographicDisplays 2.4.1** has been certified.
 
-Only certified releases are supported.
+**&rarr;** Only certified releases are supported.
 
 ***
 
