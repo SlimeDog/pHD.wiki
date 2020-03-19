@@ -55,5 +55,5 @@ Give us a chance to help.
 We are active on the Discussion forum and on GitHub,
 and we will make it right as quickly as possible.
 
-Issues posted in reviews will be ignored
-(without response, so that you can replace them with more positive reviews after the issues are resolved).
+&#128681; Issues posted in reviews will be ignored.
+We hope they will be replaced with more positive reviews when the issues are resolved.
