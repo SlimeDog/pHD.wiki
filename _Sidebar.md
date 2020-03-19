@@ -14,4 +14,6 @@
 &nbsp;&nbsp; ▫ [convert](https://github.com/SlimeDog/pHD/wiki/Commands-convert)<br>
 ▪ [Support](https://github.com/SlimeDog/pHD/wiki/Support)<br>
 ▪ [FAQ](https://github.com/SlimeDog/pHD/wiki/FAQ)<br>
-▪ [$Donate](https://paypal.me/RAMcIntosh)
+<!-- ▪ [$Donate](https://paypal.me/RAMcIntosh) -->
+
+<a href="https://paypal.me/RAMcIntosh">![$Donate](https://user-images.githubusercontent.com/17748923/77035741-b7d71f00-696a-11ea-99ec-5cdc07a9bfc4.gif)</a>
