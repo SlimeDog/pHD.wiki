@@ -16,4 +16,4 @@
 ▪ [FAQ](https://github.com/SlimeDog/pHD/wiki/FAQ)<br>
 <!-- ▪ [$Donate](https://paypal.me/RAMcIntosh) -->
 
-<a href="https://paypal.me/RAMcIntosh">![$Donate](https://user-images.githubusercontent.com/17748923/77035741-b7d71f00-696a-11ea-99ec-5cdc07a9bfc4.gif)</a>
+<a target="_blank" href="https://paypal.me/RAMcIntosh">![$Donate](https://user-images.githubusercontent.com/17748923/77035741-b7d71f00-696a-11ea-99ec-5cdc07a9bfc4.gif)</a>
