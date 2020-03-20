@@ -52,27 +52,8 @@ In all cases, if a permission is specified, the player must have the required pe
 <tr>     <td> Deactivates after the specified duration, regardless of player distance</td></tr>
 <tr><td rowspan=2>specified</td><td rowspan=2>unspecified</td><td> Activates when the player moves within the specified distance</td></tr>
 <tr>     <td> Deactivates when the player moves outside the specified distance</td></tr>
-<tr><td rowspan=2>unspecified</td><td rowspan=2>specified</td><td> Activates when the player moves within the default distance</td></tr>
-<tr>     <td> Deactivates when the player moves outside the default distance</td></tr>
+<tr><td rowspan=2>unspecified</td><td rowspan=2>specified</td><td> Activates for the specified duration, when the player moves within the default distance</td></tr>
+<tr>     <td> Deactivates after the specified duration, regardless of player distance</td></tr>
 <tr><td rowspan=2>unspecified</td><td rowspan=2>unspecified</td><td> Activates when the player joins the world, even if outside MC view distance</td></tr>
 <tr>     <td>Deactivates when the player leaves the world or disconnects from the server</td></tr>
 </table>
-<!--
-ALWAYS  ACTIVATION MATRIX, supplied by Mart
-        D = distance, specified (set explicitly) or default (not set)
-        S = seconds, specified (set explicitly) or default (not set)
-        P = permissions, specified (set explicitly) or none (not set); if none, P:true for all players
-        T = time specified (set explicitly: required for MCTIME/IRLTIME)
-        +-------------+-------------+------------------------------------------------------------------------+
-        | D specified | S specified | Activates for S seconds when player moves with distance D, if P:true   |
-        |             |             | Deactivates after S seconds, regardless of player distance             |
-        +-------------+-------------+------------------------------------------------------------------------+
-        | D specified | S default   | Activates when player moves within distance D, if P:true               |
-        |             |             | Deactivates when player moves beyond distance D                        |
-        +-------------+-------------+------------------------------------------------------------------------+
-        | D default   | S specified | UNDEFINED, not legitimately possible; probably activates for 1 tick    |
-        +-------------+-------------+------------------------------------------------------------------------+
-        | D default   | S default   | Activates when player joins the world, if P:true, with MC restrictions |
-        |             |             | Deactivates when player leaves the world or disconnects                |
-        +-------------+-------------+------------------------------------------------------------------------+
--->
