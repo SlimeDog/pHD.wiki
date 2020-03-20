@@ -52,8 +52,8 @@ In all cases, if a permission is specified, the player must have the required pe
 <tr>     <td> Deactivates after the specified duration, regardless of player distance</td></tr>
 <tr><td rowspan=2>specified</td><td rowspan=2>unspecified</td><td> Activates when the player moves within the specified distance</td></tr>
 <tr>     <td> Deactivates when the player moves outside the specified distance</td></tr>
-<tr><td rowspan=2>unspecified</td><td rowspan=2>specified</td><td>UNDEFINED, not allowed by pHD commands</td></tr>
-<tr>     <td>&nbsp; </td></tr>
+<tr><td rowspan=2>unspecified</td><td rowspan=2>specified</td><td> Activates when the player moves within the default distance</td></tr>
+<tr>     <td> Deactivates when the player moves outside the default distance</td></tr>
 <tr><td rowspan=2>unspecified</td><td rowspan=2>unspecified</td><td> Activates when the player joins the world, even if outside MC view distance</td></tr>
 <tr>     <td>Deactivates when the player leaves the world or disconnects from the server</td></tr>
 </table>
