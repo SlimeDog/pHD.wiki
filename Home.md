@@ -24,7 +24,8 @@ Based on _ad hoc_ usage,
 
 **pHD** may or may not work on previous Spigot releases or non-Spigot variants.
 
-**HolographicDisplays 2.3.2** and **HolographicDisplays 2.4.0** should work, with compatible Spigot releases, but only **HolographicDisplays 2.4.1** has been certified.
+**HolographicDisplays 2.3.2** and **HolographicDisplays 2.4.0** should work with compatible Spigot releases,
+but only **HolographicDisplays 2.4.1** has been certified.
 
 &#128681; Only certified releases are supported.
 
