@@ -21,7 +21,8 @@ Display is always subject to the optional restrictions, listed below. For exampl
 <tr><td>seconds</td><td>integer</td><td>View the hologram for the specified duration, in seconds</td></tr>
 <tr><td>permission</td><td>string</td><td>View the hologram only with the specified permission</td></tr>
 </table>
-In most cases, the default values for distance and duration are used if specific values are not set. Type ALWAYS is a special case -- see the table below.
+
+In most cases, the default values for distance and duration are used if specific values are not set. See [Configuration](https://github.com/SlimeDog/pHD/wiki/Configuration). Type ALWAYS is a special case -- see the table below.
 
 ### Examples
 ```
