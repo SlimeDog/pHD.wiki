@@ -16,3 +16,6 @@ Any message may be changed to reflect your locale, preferences, and server style
 * Reload **pHD** or restart the server.
 
 The messages file must contain [valid YAML](http://www.yamllint.com).
+
+&#128681; Errors in the messages file will cause **pHD** to be disabled.
+Check the log, correct the errors and restart the server.
