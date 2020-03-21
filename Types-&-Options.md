@@ -7,8 +7,8 @@
 ### Types
 Display is always subject to the optional restrictions, listed below. For example: a hologram cannot be viewed if the player does not have the required permission.
 <table>
-<tr><td><b>type</b></td><td><b>parameter</b></td><td><b>value</b></td><td><b>description</b></td></tr>
-<tr><td>ALWAYS</td><td>times</td><td>integer</td><td>View the hologram always</td></tr>
+<tr><td><b>type</b></td><td><b>parameter</b></td><td><b>format</b></td><td><b>description</b></td></tr>
+<tr><td>ALWAYS</td><td> </td><td> </td><td>View the hologram always</td></tr>
 <tr><td>NTIMES</td><td>times</td><td>integer</td><td>View the hologram a limited number of times</td></tr>
 <tr><td>MCTIME</td><td>time</td><td>hh:mm</td><td>View the hologram at the specified MC time</td></tr>
 <tr><td>IRLTIME</td><td>time</td><td>hh:mm</td><td>View the hologram at the specified IRL time</td></tr>
@@ -16,7 +16,7 @@ Display is always subject to the optional restrictions, listed below. For exampl
 
 ### Options
 <table>
-<tr><td><b>option</b></td><td><b>value</b></td><td><b>description</b></td></tr>
+<tr><td><b>option</b></td><td><b>format</b></td><td><b>description</b></td></tr>
 <tr><td>distance</td><td>number</td><td>View the hologram only within the specified distance, in blocks</td></tr>
 <tr><td>seconds</td><td>integer</td><td>View the hologram for the specified time, in seconds</td></tr>
 <tr><td>permission</td><td>string</td><td>View the hologram only with the specified permission</td></tr>
