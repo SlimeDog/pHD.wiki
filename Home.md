@@ -2,7 +2,7 @@
 
 ### Overview
 **pHD** manages the display of holograms defined by **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)**.
-It adds fine control over display activation and duration, plus permission-based restriction.
+It adds fine control over hologram visibility and duration, plus permission-based restriction.
 **pHD** does not modify the content of the holograms themselves.
 See [Technical Details](https://github.com/SlimeDog/pHD/wiki/Technical-Details) for more information.
 
