@@ -42,8 +42,8 @@ Unset playercount of player_1; now 0
 ```
 
 ```
-/phd unset hologram_D ALWAYS flashOn flashOff
-Unset flashOn, flashOff
+/phd unset hologram_D ALWAYS flash
+Unset flash
 ```
 
 ### Localization
