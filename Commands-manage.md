@@ -18,6 +18,7 @@ After management is initiated, additional options may be set with the [set](http
 * type
 * option(s)
 
+See [Types & Options](https://github.com/SlimeDog/pHD/wiki/Types-&-Options) for hologram types and options.
 Tab-completion is available for all required parameters, and will list only legal options.
 If **LuckPerms** (5.0 or higher) is installed, tab-completion is available for permissions.
 
