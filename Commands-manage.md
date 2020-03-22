@@ -46,6 +46,11 @@ Started managing hologram hologram_B of type ALWAYS: seconds=30, distance=25
 Started managing hologram hologram_C of type NTIMES: times=5
 ```
 
+```
+/phd manage hologram_D ALWAYS flash 1.5
+Started managing hologram hologram_D of type ALWAYS: flash=1.5
+```
+
 ### Localization
 
 Messages may be localized. See [Localization](https://github.com/SlimeDog/pHD/wiki/Localization).
