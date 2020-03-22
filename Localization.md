@@ -1,7 +1,5 @@
 ![pHD ▪ An intelligent manager for HolographicDisplays](https://user-images.githubusercontent.com/17748923/76725878-c7592c80-670c-11ea-85ca-039a78baa3f1.png)
 
-## Localization
-
 The current default messages file may be found on [GitHub](https://github.com/SlimeDog/pHD/blob/master/src/main/resources/messages.yml).
 
 Any message may be changed to reflect your locale, preferences, and server style. Multiple language files are not supported.
