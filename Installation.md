@@ -1,6 +1,5 @@
 ![pHD ▪ An intelligent manager for HolographicDisplays](https://user-images.githubusercontent.com/17748923/76725878-c7592c80-670c-11ea-85ca-039a78baa3f1.png)
 
-## Installation
 Initial installation should always be performed first on a test server, in order to verify configuration and results. We strongly recommend saving a server backup before proceeding.
 
 * Verify that your server is running a compatible version of Spigot. See [Version Support](https://github.com/SlimeDog/pHD/wiki#version-support).
