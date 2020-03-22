@@ -15,6 +15,7 @@ The **unmanage** copies removes **pHD** management of a hologram.
 * hologram
 * type
 
+See [Types & Options](https://github.com/SlimeDog/pHD/wiki/Types-&-Options) for hologram types and options.
 Tab-completion is available for all required parameters.
 
 ### Output
