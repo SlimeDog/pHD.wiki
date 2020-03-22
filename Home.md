@@ -1,12 +1,12 @@
 ![pHD ▪ An intelligent manager for HolographicDisplays](https://user-images.githubusercontent.com/17748923/76725878-c7592c80-670c-11ea-85ca-039a78baa3f1.png)
 
-## Overview
+### Overview
 **pHD** manages the display of holograms defined by **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)**.
 It adds fine control over display activation and duration, plus permission-based restriction.
 **pHD** does not modify the content of the holograms themselves.
 See [Technical Details](https://github.com/SlimeDog/pHD/wiki/Technical-Details) for more information.
 
-Vanilla **HolographicDisplays** simply displays a hologram whenever a player is within view distance. **pHD** manages hologram activation based on a combination of display types and options. Types include per-player limitation on the number of views, and activation at specific Minecraft or real-world times of day. Options include the activation duration, acquisition distance, flashing, and permissions restriction. Multiple types and options may be associated with any hologram.
+**pHD** manages hologram visibility based on a combination of display types and options. Types include per-player limitation on the number of views, and activation at specific Minecraft or real-world times of day. Options include the visibility duration, acquisition distance, flashing, and permissions restriction. Multiple types and options may be associated with any hologram.
 See [Types & Options](https://github.com/SlimeDog/pHD/wiki/Types-&-Options) for more details.
 
 All **pHD** commands are accessible at the console, and in-game with appropriate permissions (default OP). Tab-completion is supported for all commands.
