@@ -1,6 +1,6 @@
 ![pHD ▪ An intelligent manager for HolographicDisplays](https://user-images.githubusercontent.com/17748923/76725878-c7592c80-670c-11ea-85ca-039a78baa3f1.png)
 
-### Overview
+## Overview
 **pHD** manages the display of holograms defined by **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)**.
 It adds fine control over display activation and duration, plus permission-based restriction.
 **pHD** does not modify the content of the holograms themselves.
