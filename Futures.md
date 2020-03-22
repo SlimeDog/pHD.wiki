@@ -5,5 +5,5 @@
 ### Spigot 1.16 Support
 
 We fully expect that **pHD** will work on **Spigot 1.16** out of the box.
-Of course, we will run the complete test protocol, and certify it as quickly as possible.
+Of course, we will certify it as quickly as possible.
 Remember that only certified Spigot releases are supported.
