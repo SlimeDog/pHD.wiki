@@ -6,7 +6,9 @@ It adds fine control over display activation and duration, plus permission-based
 **pHD** does not modify the content of the holograms themselves.
 See [Technical Details](https://github.com/SlimeDog/pHD/wiki/Technical-Details) for more information.
 
-**pHD** manages hologram visibility based on a combination of display types and options. Types include per-player limitation on the number of views, and activation at specific Minecraft or real-world times of day. Options include the visibility duration, acquisition distance, flashing, and permissions restriction. Multiple types and options may be associated with any hologram.
+**pHD** manages hologram visibility based on a combination of display types and options.
+Types include per-player limitation on the number of views, and activation at specific Minecraft or real-world times of day. Options include the visibility duration, acquisition distance, flashing, and permissions restrictions.
+Multiple types and options may be associated with any hologram.
 See [Types & Options](https://github.com/SlimeDog/pHD/wiki/Types-&-Options) for more details.
 
 All **pHD** commands are accessible at the console, and in-game with appropriate permissions (default OP). Tab-completion is supported for all commands.
