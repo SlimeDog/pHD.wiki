@@ -41,6 +41,11 @@ Unset distance, seconds; now using default
 Unset playercount of player_1; now 0
 ```
 
+```
+/phd unset hologram_D ALWAYS flashOn flashOff
+Unset flashOn, flashOff
+```
+
 ### Localization
 
 Messages may be localized. See [Localization](https://github.com/SlimeDog/pHD/wiki/Localization).
