@@ -17,8 +17,8 @@ Display is always subject to the optional restrictions, listed below. For exampl
 <tr><td><b>option</b></td><td><b>format</b></td><td><b>description</b></td></tr>
 <tr><td>distance</td><td>number</td><td>View the hologram only within the specified distance, in blocks</td></tr>
 <tr><td>seconds</td><td>integer</td><td>View the hologram for the specified duration, in seconds</td></tr>
-<tr><td>flash</td><td>number</td><td>Toggle the hologram on/off at the specified period, in seconds</td></tr>
-<tr><td>flashOn<br>flashOff</td><td>number<br>number</td><td>Toggle the hologram with different on/off periods, in seconds<br>Both must be specified</td></tr>
+<tr><td>flash</td><td>number</td><td>Toggle the hologram on/off at the specified period, in seconds; minimum 1.0</td></tr>
+<tr><td>flashOn<br>flashOff</td><td>number<br>number</td><td>Toggle the hologram with different on/off periods, in seconds; minimum 1.0<br>Both values must be specified</td></tr>
 <tr><td>permission</td><td>string</td><td>View the hologram only with the specified permission</td></tr>
 </table>
 
