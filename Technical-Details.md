@@ -9,3 +9,11 @@ Vanilla **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-disp
 **pHD** does not modify the content of the holograms themselves.
 
 ### Soft dependencies
+
+[Citizens](https://dev.bukkit.org/projects/citizens/)
+
+[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)
+
+[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)
+
+[MultiWorld](https://www.spigotmc.org/resources/multiworld.67747/)
