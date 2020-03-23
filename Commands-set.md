@@ -3,7 +3,7 @@
 ### Synopsis
 
 ```
-/phd set <hologram> <type> <option ...>
+/phd set <hologram> <type> <option value> [<option value> ...]
 ```
 
 ### Description
@@ -18,7 +18,7 @@ Multiple options may be set simultaneously; at least one option must be specifie
 * option(s)
 
 See [Types & Options](https://github.com/SlimeDog/pHD/wiki/Types-&-Options) for hologram types and options.
-Tab-completion is available for all required parameters, and will list only legal options.
+Tab-completion is available for all parameters, and will list only legal options.
 If **LuckPerms** (5.0 or higher) is installed, tab-completion is available for permissions.
 
 ### Output
