@@ -9,7 +9,7 @@
 ### Description
 
 The **unset** copies removes the specified options from a **pHD** hologram.
-Multiple options may be unset simultaneously; at least one option must be specified.
+Multiple options may be unset simultaneously, but at least one option must remain set.
 As a special case, a playercount for an NTIMES hologram may be reset to 0.
 
 ### Required parameters
