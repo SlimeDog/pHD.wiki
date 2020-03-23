@@ -3,7 +3,10 @@
 ### Synopsis
 
 ```
-/phd manage <hologram> <type> <option ...>
+/phd manage <hologram> ALWAYS [<option value> ...]
+/phd manage <hologram> IRLTIME time <value> [<option value> ...]
+/phd manage <hologram> MCTIME time <value> [<option value> ...]
+/phd manage <hologram> NTIMES times <value> [<option value> ...]
 ```
 
 ### Description
