@@ -18,7 +18,7 @@ The output is paged, showing 10 holograms per page.
 * Hologram type
 
 See [Types & Options](https://github.com/SlimeDog/pHD/wiki/Types-&-Options) for hologram types.
-Tab-completion is available for all required parameters.
+Tab-completion is available for all parameters.
 
 ### Optional parameters
 
