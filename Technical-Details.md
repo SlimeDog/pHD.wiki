@@ -17,7 +17,7 @@ If **[Citizens](https://dev.bukkit.org/projects/citizens/)** is enabled, **pHD**
 
 If **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** is enabled, **pHD** uses **LuckPerms** data to populate tab-completion for the permission option.
 
-If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)** or **[MultiWorld](https://www.spigotmc.org/resources/multiworld.67747/)** is enabled, **pHD** ensures that it processes relevant world manager events, so that holograms in all worlds can be identified.
+If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)** or **[MultiWorld](https://www.spigotmc.org/resources/multiworld.67747/)** is enabled, **pHD** ensures that it processes relevant world manager events, so that holograms in all worlds are identified.
 
 ### Build platform
 * Java 1.8
