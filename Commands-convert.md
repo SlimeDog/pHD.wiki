@@ -18,7 +18,7 @@ The database file for the sourceStorageType must exist.
 * sourceStorageType
 * targetStorageType
 
-Tab-completion is available for all required parameters.
+Tab-completion is available for all parameters.
 
 ### Output
 
