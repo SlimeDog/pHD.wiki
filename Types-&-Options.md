@@ -6,19 +6,20 @@
 Display is always subject to the optional restrictions, listed below. For example: a hologram cannot be viewed if the player does not have the required permission.
 <table>
 <tr><td><b>type</b></td><td><b>parameter</b></td><td><b>format</b></td><td><b>description</b></td></tr>
-<tr><td>ALWAYS</td><td> </td><td> </td><td>View the hologram always</td></tr>
-<tr><td>NTIMES</td><td>times</td><td>integer</td><td>View the hologram a limited number of times</td></tr>
-<tr><td>MCTIME</td><td>time</td><td>hh:mm</td><td>View the hologram at the specified MC time</td></tr>
-<tr><td>IRLTIME</td><td>time</td><td>hh:mm</td><td>View the hologram at the specified IRL time</td></tr>
+<tr><td>ALWAYS</td><td> </td><td> </td><td>View the hologram always, restricted by options</td></tr>
+<tr><td>IRLTIME</td><td>time</td><td>hh:mm</td><td>View the hologram at the specified IRL time, restricted by other options</td></tr>
+<tr><td>MCTIME</td><td>time</td><td>hh:mm</td><td>View the hologram at the specified MC time, restricted by other options</td></tr>
+<tr><td>NTIMES</td><td>times</td><td>integer</td><td>View the hologram a limited number of times, restricted by other options</td></tr>
 </table>
 
 ### Options
 <table>
 <tr><td><b>option</b></td><td><b>format</b></td><td><b>description</b></td></tr>
 <tr><td>distance</td><td>number</td><td>View the hologram only within the specified distance, in blocks</td></tr>
-<tr><td>seconds</td><td>integer</td><td>View the hologram for the specified duration, in seconds</td></tr>
+<tr><td>seconds</td><td>integer</td><td>View the hologram for a specified duration, in seconds</td></tr>
 <tr><td>flash</td><td>number</td><td>Toggle the hologram on/off at the specified period, in seconds; minimum 1.0</td></tr>
-<tr><td>flashOn<br>flashOff</td><td>number<br>number</td><td>Toggle the hologram with different on/off periods, in seconds<br>Both values must be specified</td></tr>
+<tr><td>flashOn<br>&nbsp;</td><td>number<br>&nbsp;</td><td>Toggle the hologram on for a specified duration, in seconds<br>Must be combined with flashOff</td></tr>
+<tr><td>flashOff<br>&nbsp;</td><td>number<br>&nbsp;</td><td>Toggle the hologram off for a specified duration, in seconds<br>Must be combined with flashOn</td></tr>
 <tr><td>permission</td><td>string</td><td>View the hologram only with the specified permission</td></tr>
 </table>
 
@@ -26,9 +27,9 @@ In most cases, the default values for distance and duration are used if specific
 
 ### Examples
 ```
-phd manage hologram_A ALWAYS distance 5
+phd manage hologram_A ALWAYS distance 5.5
 ```
-Display hologram_A whenever the player moves within 5 blocks of it.
+Display hologram_A whenever the player moves within 5.5 blocks of it.
 Use case: Create a secret hologram that is viewable only when very near to it.
 This is similar to a standard hologram, but with the view distance reduced to 5 blocks.
 
