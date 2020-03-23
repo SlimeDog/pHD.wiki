@@ -2,18 +2,15 @@
 
 ### Under the covers
 
-Vanilla **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)** displays a hologram whenever a player is within view distance.
-
-**pHD** uses the **[VisibilityManager](https://ci.codemc.io/job/filoghost/job/HolographicDisplays/javadoc/com/gmail/filoghost/holographicdisplays/api/VisibilityManager.html)** of the **[HolographicDisplaysAPI](https://dev.bukkit.org/projects/holographic-displays)** to modify the visibility of managed holograms for each player.
+Vanilla **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)** displays holograms whenever a player is within the standard Minecraft view distance.
+**pHD** invokes the HolographicDisplays **[VisibilityManager](https://ci.codemc.io/job/filoghost/job/HolographicDisplays/javadoc/com/gmail/filoghost/holographicdisplays/api/VisibilityManager.html)** to filter hologram visibility for each player, based on **pHD** configuration and per-hologram settings.
 
 **pHD** does not modify the content of the holograms themselves.
 
 ### Soft dependencies
 
-[Citizens](https://dev.bukkit.org/projects/citizens/)
+If **[Citizens](https://dev.bukkit.org/projects/citizens/)** is enabled, **pHD** ensures that player NPCs do not trigger the hologram visibility logic.
 
-[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)
+If **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** is enabled, **pHD** uses **LuckPerms** data to populate tab-completion for the permission option.
 
-[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)
-
-[MultiWorld](https://www.spigotmc.org/resources/multiworld.67747/)
+If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)** or **[MultiWorld](https://www.spigotmc.org/resources/multiworld.67747/)** is enabled, **pHD** ensures that it processes relevant world manager events, so that holograms in all worlds can be identified.
