@@ -3,7 +3,7 @@
 ### Synopsis
 
 ```
-/phd unset <hologram> <type> <option ...>
+/phd unset <hologram> <type> <option> [<option> ...]
 ```
 
 ### Description
@@ -19,7 +19,7 @@ As a special case, a playercount for an NTIMES hologram may be reset to 0.
 * option(s)
 
 See [Types & Options](https://github.com/SlimeDog/pHD/wiki/Types-&-Options) for hologram types and options.
-Tab-completion is available for all required parameters, and will list only legal options.
+Tab-completion is available for all parameters, and will list only legal options.
 
 ### Output
 
