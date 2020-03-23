@@ -31,7 +31,7 @@ phd manage hologram_A ALWAYS distance 5.5
 ```
 Display hologram_A whenever the player moves within 5.5 blocks of it.
 Use case: Create a secret hologram that is viewable only when very near to it.
-This is similar to a standard hologram, but with the view distance reduced to 5 blocks.
+This is similar to a standard hologram, but with the view distance reduced to 5.5 blocks.
 
 ```
 phd manage hologram_B NTIMES 3 distance 20
