@@ -17,7 +17,7 @@ If **[Citizens](https://dev.bukkit.org/projects/citizens/)** is enabled, **pHD**
 
 If **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** is enabled, **pHD** uses **LuckPerms** data to populate tab-completion for the permission option.
 
-If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)** or **[MultiWorld](https://www.spigotmc.org/resources/multiworld.67747/)** is enabled, **pHD** ensures that it processes relevant world manager events, so that holograms in all worlds are identified.
+If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)** or **[MultiWorld](https://www.spigotmc.org/resources/multiworld.67747/)** is enabled, **pHD** processes relevant world manager events, so that holograms in all worlds are identified.
 
 ### Build platform
 
@@ -30,7 +30,7 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 
 <table>
 <tr><td><b>Java</b></td><td><b>Spigot (Jenkins)</b></td><td><b>HD</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
-<tr><td> 11.0.6 </td><td> 1.15.2 (2648)   </td><td> 2.4.1 </td><td> 2.0.26-b1852 </td><td> 5.0.100 </td><td> 4.1.1-b777 </td></tr>
+<tr><td> 11.0.6 </td><td> 1.15.2 (2648)   </td><td> 2.4.1 </td><td> 2.0.26-b1852 </td><td> 5.0.104 </td><td> 4.1.1-b777 </td></tr>
 <tr><td> 11.0.6 </td><td> 1.14.4 (2502)   </td><td> 2.4.1 </td><td> 2.0.25-b1784 </td><td> 5.0.16  </td><td> 4.1.1-b777 </td></tr>
 <tr><td> 11.0.6 </td><td> 1.13.2 (2148-a) </td><td> 2.4.1 </td><td> 2.0.25-b1743 </td><td> 4.4.1   </td><td> 4.1.0-b773 </td></tr>
 </table>
