@@ -22,8 +22,8 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 ### Build platform
 
 <table>
-<tr><td><b>Java</b></td><td><b>Spigot (Jenkins)</b></td><td><b>HD</b></tr>
-<tr><td> 8.x.x </td><td> 1.15.2 </td><td> 2.4.1 </td></tr>
+<tr><td><b>Java</b></td><td><b>Maven</b></td><td><b>Spigot</b></td><td><b>HD</b></tr>
+<tr><td> 1.8.0_201 </td><td> 3.6.0 </td><td> 1.15.2 </td><td> 2.4.2 </td></tr>
 </table>
 
 ### Certification platforms
