@@ -20,8 +20,11 @@ If **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permis
 If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)** or **[MultiWorld](https://www.spigotmc.org/resources/multiworld.67747/)** is enabled, **pHD** ensures that it processes relevant world manager events, so that holograms in all worlds are identified.
 
 ### Build platform
-* Java 1.8
-* ???
+
+<table>
+<tr><td><b>Java</b></td><td><b>Spigot (Jenkins)</b></td><td><b>HD</b></tr>
+<tr><td> 8.x.x </td><td> 1.15.2 </td><td> 2.4.1 </td></tr>
+</table>
 
 ### Certification platforms
 
