@@ -4,6 +4,9 @@
 
 Free support for **pHD** is offered by our team and other members of the community.
 
+&#128681; Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
+Please update to a certified release before proceeding.
+
 ### Help understanding features, installation, and configuration
 
 Please seek help in the following places.
