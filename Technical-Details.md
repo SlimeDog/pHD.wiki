@@ -35,4 +35,4 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 <tr><td> 11.0.6 </td><td> 1.13.2 (2148-a) </td><td> 2.4.1 </td><td> 2.0.25-b1743 </td><td> 4.4.1   </td><td> 4.1.0-b773 </td></tr>
 </table>
 
-&#128681; Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
+&#128681; Reminder: Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
