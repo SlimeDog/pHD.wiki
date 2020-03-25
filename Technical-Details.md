@@ -63,8 +63,8 @@ CREATE TABLE phd_player (
         PRIMARY KEY (player_UUID, hologram_name, hologram_type)
         );
 
-CREATE INDEX phd_player_hindex ON phd_player ( player_UUID, hologram_name, hologram_type ) ;
-CREATE INDEX phd_player_pindex ON phd_player ( player_name ) ;
+CREATE INDEX phd_player_pindex ON phd_player ( player_UUID );
+CREATE INDEX phd_player_hindex ON phd_player ( hologram_name, hologram_type );
 
 CREATE TABLE phd_playerUUIDmap (
         player_UUID STRING(36) NOT NULL,
