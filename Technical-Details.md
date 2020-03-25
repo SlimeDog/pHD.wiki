@@ -36,3 +36,30 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 </table>
 
 &#128681; Reminder: Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
+
+### SQLITE schemae
+
+<!-- CREATE TABLE phd_hologram(hologram STRING(255) NOT NULL, type STRING(255) NOT NULL, activation_distance REAL, display_seconds INT, periodic_time STRING, activation_times INT, permission STRING(255), flash_on REAL, flash_off REAL, PRIMARY KEY (hologram, type)); -->
+phd_hologram
+<table>
+<tr><td> <b>attribute</b>    </td><td> <b>type</b>          </td><td> <b>keys</b> </td> </tr>
+<tr><td> hologram            </td><td> STRING(255) NOT NULL </td><td> primary </td></tr>
+<tr><td> type                </td><td> STRING(255) NOT NULL </td><td> primary </td></tr>
+<tr><td> activation_distance </td><td> REAL                 </td><td></td></tr>
+<tr><td> display_seconds     </td><td> INT                  </td><td></td></tr>
+<tr><td> periodic_time       </td><td> STRING               </td><td></td></tr>
+<tr><td> activation_times    </td><td> INT                  </td><td></td></tr>
+<tr><td> permission          </td><td> STRING(255)          </td><td></td></tr>
+<tr><td> flash_on            </td><td> REAL                 </td><td></td></tr>
+<tr><td> flash_off           </td><td> REAL                 </td><td></td></tr>
+</table>
+
+<!-- CREATE TABLE phd_player(playerUUID STRING(36) NOT NULL, hologram_id STRING(255), type STRING(255) NOT NULL, ntimes INT, PRIMARY KEY (playerUUID, hologram_id, type)); -->
+phd_player
+<table>
+<tr><td> <b>attribute</b> </td><td> <b>type</b>          </td><td> <b>keys</b> </td> </tr>
+<tr><td> playerUUID       </td><td> STRING(36) NOT NULL  </td><td> primary </td></tr>
+<tr><td> hologram_id      </td><td> STRING(255)          </td><td> primary </td></tr>
+<tr><td> type             </td><td> STRING(255) NOT NULL </td><td> primary </td></tr>
+<tr><td> ntimes           </td><td> INT                  </td></tr>
+</table>
