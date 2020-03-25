@@ -40,7 +40,7 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 ### SQLITE schema
 
 ```
-CREATE TABLE IF NOT EXISTS phd_hologram (
+CREATE TABLE phd_hologram (
         hologram_name VARCHAR(255) NOT NULL,
         hologram_type VARCHAR(16) NOT NULL,
         activation_distance REAL DEFAULT -1.0,
@@ -53,9 +53,9 @@ CREATE TABLE IF NOT EXISTS phd_hologram (
         PRIMARY KEY (hologram_name, hologram_type)
         );
 
-CREATE INDEX IF NOT EXISTS phd_hologram_hindex ON phd_hologram ( hologram_name, hologram_type );
+CREATE INDEX phd_hologram_hindex ON phd_hologram ( hologram_name, hologram_type );
 
-CREATE TABLE IF NOT EXISTS phd_player (
+CREATE TABLE phd_player (
         player_UUID VARCHAR(36) NOT NULL,
         hologram_name VARCHAR(255) NOT NULL,
         hologram_type VARCHAR(16) NOT NULL,
@@ -63,15 +63,15 @@ CREATE TABLE IF NOT EXISTS phd_player (
         PRIMARY KEY (player_UUID, hologram_name, hologram_type)
         );
 
-CREATE INDEX IF NOT EXISTS phd_player_pindex ON phd_player ( player_UUID );
-CREATE INDEX IF NOT EXISTS phd_player_hindex ON phd_player ( hologram_name, hologram_type );
+CREATE INDEX phd_player_pindex ON phd_player ( player_UUID );
+CREATE INDEX phd_player_hindex ON phd_player ( hologram_name, hologram_type );
 
-CREATE TABLE IF NOT EXISTS phd_playerUUID (
-        player_UUID VARCHAR(36) NOT NULL,
+CREATE TABLE phd_playerUUID (
+        player_UUID VARCHAR(36) UNIQUE NOT NULL,
         player_name VARCHAR(16) NOT NULL,
         PRIMARY KEY (player_name, player_UUID)
         );
 
-CREATE INDEX IF NOT EXISTS phd_playerUUIDmap_UUID ON phd_playerUUID ( player_UUID );
-CREATE INDEX IF NOT EXISTS phd_playerUUIDmap_name ON phd_playerUUID ( player_name );
+CREATE INDEX phd_playerUUIDmap_UUID ON phd_playerUUID ( player_UUID );
+CREATE INDEX phd_playerUUIDmap_name ON phd_playerUUID ( player_name );
 ```
