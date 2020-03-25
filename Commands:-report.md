@@ -9,7 +9,7 @@
 
 ### Description
 
-The **report** command displays information about a **pHD**-managed hologram.
+The **report** command displays player views of **pHD**-managed hologram of type NTIMES.
 The output is paged, showing 10 holograms per page.
 
 ### Required parameters
@@ -19,6 +19,7 @@ The output is paged, showing 10 holograms per page.
 
 <!-- See [Types & Options](https://github.com/SlimeDog/pHD/wiki/Types-&-Options) for hologram types. -->
 Tab-completion is available for all parameters.
+Only connected players in available for tab-completion.
 
 ### Optional parameters
 
