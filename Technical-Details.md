@@ -37,29 +37,41 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 
 &#128681; Reminder: Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
 
-### SQLITE schemae
+### SQLITE schema
 
-<!-- CREATE TABLE phd_hologram(hologram STRING(255) NOT NULL, type STRING(255) NOT NULL, activation_distance REAL, display_seconds INT, periodic_time STRING, activation_times INT, permission STRING(255), flash_on REAL, flash_off REAL, PRIMARY KEY (hologram, type)); -->
-phd_hologram
-<table>
-<tr><td> <b>attribute</b>    </td><td> <b>type</b>          </td><td> <b>keys</b> </td> </tr>
-<tr><td> hologram            </td><td> STRING(255) NOT NULL </td><td> primary </td></tr>
-<tr><td> type                </td><td> STRING(255) NOT NULL </td><td> primary </td></tr>
-<tr><td> activation_distance </td><td> REAL                 </td><td></td></tr>
-<tr><td> display_seconds     </td><td> INT                  </td><td></td></tr>
-<tr><td> periodic_time       </td><td> STRING               </td><td></td></tr>
-<tr><td> activation_times    </td><td> INT                  </td><td></td></tr>
-<tr><td> permission          </td><td> STRING(255)          </td><td></td></tr>
-<tr><td> flash_on            </td><td> REAL                 </td><td></td></tr>
-<tr><td> flash_off           </td><td> REAL                 </td><td></td></tr>
-</table>
+```
+CREATE TABLE phd_hologram (
+        hologram_name STRING(255) NOT NULL,
+        hologram_type STRING(16) NOT NULL,
+        activation_distance REAL,
+        display_seconds INTEGER,
+        clock_time STRING(8),
+        max_views INTEGER,
+        permission STRING(255),
+        flash_on REAL,
+        flash_off REAL,
+        PRIMARY KEY (hologram_name, hologram_type)
+        );
 
-<!-- CREATE TABLE phd_player(playerUUID STRING(36) NOT NULL, hologram_id STRING(255), type STRING(255) NOT NULL, ntimes INT, PRIMARY KEY (playerUUID, hologram_id, type)); -->
-phd_player
-<table>
-<tr><td> <b>attribute</b> </td><td> <b>type</b>          </td><td> <b>keys</b> </td> </tr>
-<tr><td> playerUUID       </td><td> STRING(36) NOT NULL  </td><td> primary </td></tr>
-<tr><td> hologram_id      </td><td> STRING(255)          </td><td> primary </td></tr>
-<tr><td> type             </td><td> STRING(255) NOT NULL </td><td> primary </td></tr>
-<tr><td> ntimes           </td><td> INT                  </td></tr>
-</table>
+CREATE INDEX phd_hologram_hindex ON phd_hologram ( hologram_name, hologram_type );
+
+CREATE TABLE phd_player (
+        player_UUID STRING(36) NOT NULL,
+        hologram_name STRING(255) NOT NULL,
+        hologram_type STRING(16) NOT NULL,
+        views INTEGER,
+        PRIMARY KEY (player_UUID, hologram_name, hologram_type)
+        );
+
+CREATE INDEX phd_player_hindex ON phd_player ( player_UUID, hologram_name, hologram_type ) ;
+CREATE INDEX phd_player_pindex ON phd_player ( player_name ) ;
+
+CREATE TABLE phd_playerUUIDmap (
+        player_UUID STRING(36) NOT NULL,
+        player_name STRING(16) NOT NULL,
+        PRIMARY KEY (player_name, player_UUID)
+        );
+
+CREATE INDEX phd_playerUUIDmap_UUID ON phd_playerUUIDmap ( player_UUID ) ;
+CREATE INDEX phd_playerUUIDmap_name ON phd_playerUUIDmap ( player_name ) ;
+```
