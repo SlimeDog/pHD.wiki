@@ -19,7 +19,7 @@ The output is paged, showing 10 holograms per page.
 
 <!-- See [Types & Options](https://github.com/SlimeDog/pHD/wiki/Types-&-Options) for hologram types. -->
 Tab-completion is available for all parameters.
-Only connected players in available for tab-completion.
+Offline player names are cached; type a few characters to trigger tab-completion from the cache.
 
 ### Optional parameters
 
