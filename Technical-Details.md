@@ -53,7 +53,7 @@ CREATE TABLE IF NOT EXISTS phd_hologram (
         PRIMARY KEY (hologram_name, hologram_type)
         );
 
-CREATE INDEX phd_hologram_hindex ON phd_hologram ( hologram_name, hologram_type );
+CREATE INDEX IF NOT EXISTS phd_hologram_hindex ON phd_hologram ( hologram_name, hologram_type );
 
 CREATE TABLE IF NOT EXISTS phd_player (
         player_UUID VARCHAR(36) NOT NULL,
@@ -63,15 +63,15 @@ CREATE TABLE IF NOT EXISTS phd_player (
         PRIMARY KEY (player_UUID, hologram_name, hologram_type)
         );
 
-CREATE INDEX phd_player_pindex ON phd_player ( player_UUID );
-CREATE INDEX phd_player_hindex ON phd_player ( hologram_name, hologram_type );
+CREATE INDEX IF NOT EXISTS phd_player_pindex ON phd_player ( player_UUID );
+CREATE INDEX IF NOT EXISTS phd_player_hindex ON phd_player ( hologram_name, hologram_type );
 
-CREATE TABLE IF NOT EXISTS phd_playerUUIDmap (
+CREATE TABLE IF NOT EXISTS phd_playerUUID (
         player_UUID VARCHAR(36) NOT NULL,
         player_name VARCHAR(16) NOT NULL,
         PRIMARY KEY (player_name, player_UUID)
         );
 
-CREATE INDEX phd_playerUUIDmap_UUID ON phd_playerUUIDmap ( player_UUID );
-CREATE INDEX phd_playerUUIDmap_name ON phd_playerUUIDmap ( player_name );
+CREATE INDEX IF NOT EXISTS phd_playerUUIDmap_UUID ON phd_playerUUID ( player_UUID );
+CREATE INDEX IF NOT EXISTS phd_playerUUIDmap_name ON phd_playerUUID ( player_name );
 ```
