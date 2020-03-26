@@ -3,7 +3,7 @@
 ### Synopsis
 
 ```
-/phd list [page]
+/phd list [type] [page]
 ```
 
 ### Description
@@ -19,6 +19,7 @@ None
 
 ### Optional parameters
 
+* Hologram type
 * Page number
 
 ### Output
@@ -39,8 +40,18 @@ hologram_C NTIMES
 ```
 
 ```
+/phd list ALWAYS
+Holograms (holograms 1-5, page 1/1):
+hologram_A ALWAYS
+hologram_C ALWAYS
+hologram_D ALWAYS
+hologram_G ALWAYS
+hologram_H ALWAYS
+```
+
+```
 /phd list
-Holograms (holograms 1-10, page 1/1):
+Holograms (holograms 1-8, page 1/1):
 hologram_A ALWAYS
 hologram_B NTIMES
 hologram_C ALWAYS
@@ -49,14 +60,14 @@ hologram_E NTIMES
 hologram_F MCTIME
 hologram_G ALWAYS
 hologram_H ALWAYS
-hologram_I IRLTIME
-hologram_J NTIMES
 TIP: See the next page with /phd list 2
 ```
 
 ```
 /phd list 2
-Holograms (holograms 11-12, page 2/2):
+Holograms (holograms 9-12, page 2/2):
+hologram_I IRLTIME
+hologram_J NTIMES
 hologram_K ALWAYS
 hologram_L NTIMES
 ```
