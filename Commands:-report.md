@@ -34,7 +34,7 @@ Offline player names are cached; type a few characters to trigger tab-completion
 ### Examples
 
 ```
-/phd report NTIMES SlimeDog
+/phd report NTIMES player_1
 
 ```
 
