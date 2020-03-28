@@ -38,11 +38,6 @@ Offline player names are cached; type a few characters to trigger tab-completion
 
 ```
 
-```
-/phd report NTIMES SlimeDog
-
-```
-
 ### Localization
 
 Messages may be localized. See [Localization](https://github.com/SlimeDog/pHD/wiki/Localization).
