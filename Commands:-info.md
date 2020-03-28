@@ -56,7 +56,7 @@ Type:NTIMES
 ShowTime:15s
 ActivationDistance:20.00
 Permission:
-TypeInfo: Show times: 3; Shown to (players 1-10, page 1/2): 
+TypeInfo: Show times: 3; Shown to (players 1-8, page 1/2): 
 player_A: 1
 player_B: 1
 player_C: 3
@@ -65,8 +65,6 @@ player_E: 1
 player_F: 1
 player_G: 2
 player_H: 2
-player_I: 1
-player_J: 1
 TIP: See the next page with /phd info hologram_B NTIMES 2
 ```
 
@@ -78,7 +76,9 @@ Type:NTIMES
 ShowTime:15s
 ActivationDistance:20.00
 Permission:
-TypeInfo: Show times: 3; Shown to (players 11-12, page 2/2):
+TypeInfo: Show times: 3; Shown to (players 9-12, page 2/2):
+player_I: 1
+player_J: 1
 player_K: 3
 player_L: 2
 ```
