@@ -9,7 +9,7 @@
 ### Description
 
 The **list** command displays a list of **pHD**-managed holograms.
-The output is paged, showing 8 holograms per page.
+In-game the output is paged, showing 8 holograms per page.
 
 <!--
 ### Required parameters
