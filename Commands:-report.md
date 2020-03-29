@@ -10,7 +10,7 @@
 ### Description
 
 The **report** command displays player views of **pHD**-managed hologram of type NTIMES.
-The output is paged, showing 8 holograms per page.
+In-game the output is paged, showing 8 holograms per page.
 
 ### Required parameters
 
