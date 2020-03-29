@@ -10,7 +10,7 @@
 ### Description
 
 The **info** command displays information about a **pHD**-managed hologram.
-The output is paged, when appropriate to show players for NTIMES holograms.
+In-game the output is paged, when appropriate to show players for NTIMES holograms.
 
 ### Required parameters
 
