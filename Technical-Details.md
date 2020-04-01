@@ -37,6 +37,17 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 
 &#128681; Reminder: Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
 
+### Files in plugins/pHD/
+
+<table>
+<tr><td><b>Filename</b>     </td><td> <b>Content</b> </td></tr>
+<tr><td> config.yml     </td><td> Fully-commented configuration settings </td></tr>
+<tr><td> database.db    </td><td> SQLITE database (see schema below) </td></tr>
+<tr><td> database.yml   </td><td> YAML database </td></tr>
+<tr><td> messages.yml   </td><td> Localizable in-game and console messages </td></tr>
+<tr><td> playerUUID.yml </td><td> YAML player-UUID mapping, used with YAML database </td></tr>
+</table>
+
 ### SQLITE schema
 
 ```
