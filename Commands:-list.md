@@ -4,12 +4,20 @@
 
 ```
 /phd list [type] [page]
+/phd list --zombies
 ```
 
 ### Description
 
 The **list** command displays a list of **pHD**-managed holograms.
 In-game the output is paged, showing 8 holograms per page.
+
+With the **--zombies** option,
+**list** displays items that are no longer linked with **HolographicDisplays** holograms.
+Such items are usually the result of a **HolographicDisplays** hologram being deleted.
+They are also reported by WARN messages in the console log on server start-up.
+The identified item(s) should be verified,
+then removed with the [unmanage](https://github.com/SlimeDog/pHD/wiki/Commands:-unmanage) command.
 
 <!--
 ### Required parameters
@@ -21,6 +29,7 @@ None
 
 * Hologram type
 * Page number
+* --zombies
 
 ### Output
 
@@ -70,6 +79,12 @@ hologram_I IRLTIME
 hologram_J NTIMES
 hologram_K ALWAYS
 hologram_L NTIMES
+```
+
+```
+/phd list --zombies
+Holograms (holograms 1, page 1/1):
+hologram_M ALWAYS
 ```
 
 ### Localization
