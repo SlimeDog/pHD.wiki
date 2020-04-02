@@ -12,10 +12,11 @@ This might be used in spawn areas to give information about important features.
 ### Look at this
 
 Invoke a flashing hologram to really grab the visual field.
-This might be used to mark an especially dangerous area.
+This might be used to mark an especially dangerous area, or some other must-see object.
 ```
-/phd manage danger ALWAYS flashOn 2 flashOff 1
+/phd manage demo-holo ALWAYS flashOn 3 flashOff 1
 ```
+![demo-hologram-flash-3](https://user-images.githubusercontent.com/17748923/78304165-efa99f00-74f2-11ea-8cd4-792ef3746add.gif)
 
 ### Right this way
 
@@ -24,7 +25,7 @@ hide it from players lacking permission.
 This might be used in a lobby,
 to mark portals only to those with permission to use them.
 ```
-/phd manage gateway-xanadu ALWAYS permission multiverse..portal.access.lobby_xanadu
+/phd manage gateway-xanadu ALWAYS permission multiverse.access.lobby_xanadu
 ```
 
 ### Step on it
