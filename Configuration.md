@@ -1,6 +1,6 @@
 ![pHD ▪ An intelligent manager for HolographicDisplays](https://user-images.githubusercontent.com/17748923/78174761-a2540180-740e-11ea-911b-71d5ffc63910.png)
 
-The current default configuration file may be found on [GitHub](https://github.com/SlimeDog/pHD/blob/master/src/main/resources/config.yml).
+The [current default configuration file](https://github.com/SlimeDog/pHD/blob/master/src/main/resources/config.yml) may be found on [GitHub](https://github.com/SlimeDog/pHD/blob/master/src/main/resources/config.yml).
 
 The configuration options may be changed to reflect your preferences
 <table>
