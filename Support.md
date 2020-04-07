@@ -1,6 +1,6 @@
 ![pHD ▪ An intelligent manager for HolographicDisplays](https://user-images.githubusercontent.com/17748923/78174761-a2540180-740e-11ea-911b-71d5ffc63910.png)
 
-### Questions, Bugs, Issues, Reviews
+### Questions, Bugs, Feature Requests, Reviews
 
 Free support for **pHD** is offered by our team and other members of the community.
 
