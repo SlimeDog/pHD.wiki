@@ -30,9 +30,9 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 
 <table>
 <tr><td><b>Java</b></td><td><b>Spigot (Jenkins)</b></td><td><b>HD</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
-<tr><td> 11.0.6 </td><td> 1.15.2 (2650)         </td><td> 2.4.1 </td><td> 2.0.26-b1856 </td><td> 5.0.108 </td><td> 4.1.1-b777 </td></tr>
-<tr><td> 11.0.6 </td><td> 1.14.4 final (2502)   </td><td> 2.4.1 </td><td> 2.0.25-b1784 </td><td> 5.0.16  </td><td> 4.1.1-b777 </td></tr>
-<tr><td> 11.0.6 </td><td> 1.13.2 final (2148-a) </td><td> 2.4.1 </td><td> 2.0.25-b1743 </td><td> 4.4.1   </td><td> 4.1.0-b773 </td></tr>
+<tr><td> 11.0.6 </td><td> 1.15.2 (2650)         </td><td> 2.4.1 </td><td> 2.0.26-b1856 </td><td> 5.0.72 </td><td> 4.1.1-b777 </td></tr>
+<tr><td> 11.0.6 </td><td> 1.14.4 final (2502)   </td><td> 2.4.1 </td><td> 2.0.25-b1784 </td><td> 5.0.72 </td><td> 4.1.1-b777 </td></tr>
+<tr><td> 11.0.6 </td><td> 1.13.2 final (2148-a) </td><td> 2.4.1 </td><td> 2.0.25-b1743 </td><td> 5.0.72 </td><td> 4.1.0-b773 </td></tr>
 </table>
 
 &#128681; Reminder: Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
