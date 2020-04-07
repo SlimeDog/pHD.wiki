@@ -11,7 +11,7 @@ Please update to a certified release before proceeding.
 
 Please seek help in the following places.
 
-#### ▪ The Wiki
+#### &#128214; The Wiki
 
 Please make use of the resources available here on GitHub.
 The wiki includes extensive documentation.
@@ -26,7 +26,7 @@ when the answers are easy to find here.
 Please read through the Installation and Configuration guide, the FAQs,
 and any other sections which are relevant to your question before seeking support elsewhere.
 
-#### ▪ Discussion Forum
+#### &#128172; Discussion Forum
 
 If your issue is not addressed on the wiki,
 please post a message on the SpigotMC **pHD** Discussion forum.
@@ -35,7 +35,7 @@ and we will respond as soon as humanly possible (please understand that we sleep
 
 Please do not post console logs in the Discussion forum.
 
-#### ▪ Bug Reports and Issues
+#### &#128229; Bug Reports and Feature Requests
 
 If you want to file a bug report or feature request,
 please open an issue on [GitHub](https://github.com/SlimeDog/pHD/issues/). Include
