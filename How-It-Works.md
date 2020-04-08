@@ -2,7 +2,7 @@
 
 **pHD** supports four hologram types, with different capabilities and uses.
 
-### Types
+### Display types
 Display is always subject to the optional restrictions, listed below. For example: a hologram cannot be viewed if the player does not have the required permission.
 <table>
 <tr><td><b>type</b></td><td><b>parameter</b></td><td><b>format</b></td><td><b>description</b></td></tr>
@@ -12,12 +12,12 @@ Display is always subject to the optional restrictions, listed below. For exampl
 <tr><td>NTIMES</td><td>times</td><td>integer</td><td>View the hologram a limited number of times, restricted by other options</td></tr>
 </table>
 
-### Options
+### Display options
 <table>
 <tr><td><b>option</b></td><td><b>format</b></td><td><b>description</b></td></tr>
 <tr><td>distance</td><td>number</td><td>View the hologram only within the specified distance, in blocks</td></tr>
 <tr><td>seconds</td><td>integer</td><td>View the hologram for a specified duration, in seconds</td></tr>
-<tr><td>flash<br>&nbsp;</td><td>number<br>&nbsp;</td><td>Toggle the hologram on/off at the specified period, in seconds<br>Minimum 1.0</td></tr>
+<tr><td>flash<br>&nbsp;</td><td>number<br>&nbsp;</td><td>Toggle the hologram on/off at the specified period, in seconds<br>Minimum 1.0; equivalent to flashOn=flashOff</td></tr>
 <tr><td>flashOn<br>&nbsp;</td><td>number<br>&nbsp;</td><td>Toggle the hologram on for a specified duration, in seconds<br>Minimum 1.0; must be combined with flashOff</td></tr>
 <tr><td>flashOff<br>&nbsp;</td><td>number<br>&nbsp;</td><td>Toggle the hologram off for a specified duration, in seconds<br>Minimum 1.0; must be combined with flashOn</td></tr>
 <tr><td>permission</td><td>string</td><td>View the hologram only with the specified permission</td></tr>
