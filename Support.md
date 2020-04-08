@@ -54,10 +54,10 @@ Use [pastebin](https://pastebin.com) or a similar service.
 
 ***
 
-### A word or two about Reviews
+### &#128227; A word or two about Reviews
 
 We love reviews. But please ...
 reviews are not the place to post questions or bug reports.
 
-&#128683; Issues posted in reviews will be ignored.
+Issues posted in reviews will be ignored.
 We hope they will be replaced with more positive reviews when the issues are resolved.
