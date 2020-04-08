@@ -15,17 +15,14 @@ Please update to a certified **pHD** and **Spigot** release before proceeding.
 
 #### &#128214; The Wiki
 
-Please make use of the resources available here on GitHub.
-The wiki includes extensive documentation.
-Most things are covered and explained here.
-New questions are added to the FAQs when appropriate,
+Please make use of the resources available here on The Wiki.
+The extensive documentation covers everything related to understanding and using **pHD**.
+New questions are added to the [FAQ](https://github.com/SlimeDog/pHD/wiki/FAQ) when appropriate,
 or incorporated directly into the existing documentation.
 
-Please do not be offended if we respond to a question by linking back here.
-It gets really boring answering the same questions over and over,
-when the answers are easy to find here.
+Please do not be offended if we respond to a question by gently guiding you to the answer here.
 
-Please read through the Installation and Configuration guide, the FAQs,
+Please read through the Installation and Configuration guides, the FAQs,
 and any other sections which are relevant to your question before seeking support elsewhere.
 
 #### &#128229; GitHub: The Best Place for Bug Reports and Feature Requests
@@ -62,5 +59,5 @@ Use [pastebin](https://pastebin.com) or a similar service.
 We love reviews. But please ...
 reviews are not the place to post questions or bug reports.
 
-&#128681; Issues posted in reviews will be ignored.
+&#128683; Issues posted in reviews will be ignored.
 We hope they will be replaced with more positive reviews when the issues are resolved.
