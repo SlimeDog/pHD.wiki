@@ -4,7 +4,11 @@
 **pHD** manages the display of holograms defined by **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)**.
 It adds fine control over hologram visibility and duration, plus permission-based restrictions.
 **pHD** does not modify the content of the holograms themselves.
-See [Technical Details](https://github.com/SlimeDog/pHD/wiki/Technical-Details) for more information.
+See
+[How It Works](https://github.com/SlimeDog/pHD/wiki/How-It-Works)
+and
+[Technical Details](https://github.com/SlimeDog/pHD/wiki/Technical-Details)
+for more information.
 
 **pHD** manages hologram visibility based on a combination of display types and options.
 Types include per-player limitation on the number of views, and activation at specific Minecraft or real-world times of day. Options include the visibility duration, acquisition distance, flashing, and permissions restrictions.
