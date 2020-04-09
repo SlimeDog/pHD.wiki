@@ -1,8 +1,13 @@
 ![pHD ▪ An intelligent manager for HolographicDisplays](https://user-images.githubusercontent.com/17748923/78174761-a2540180-740e-11ea-911b-71d5ffc63910.png)
 
-**pHD** supports four hologram types, with different capabilities and uses.
+Vanilla **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)** shows holograms whenever a player is within the standard Minecraft view distance.
+**pHD** invokes the HolographicDisplays **[VisibilityManager](https://ci.codemc.io/job/filoghost/job/HolographicDisplays/javadoc/com/gmail/filoghost/holographicdisplays/api/VisibilityManager.html)** to filter hologram visibility for each player, based on **pHD** configuration and per-hologram settings.
+
+**pHD** does not modify the content of the holograms themselves.
 
 ### Display types
+**pHD** supports four hologram types, with different capabilities and uses.
+
 Display is always subject to the optional restrictions, listed below. For example: a hologram cannot be viewed if the player does not have the required permission.
 <table>
 <tr><td><b>type</b></td><td><b>parameter</b></td><td><b>format</b></td><td><b>description</b></td></tr>
