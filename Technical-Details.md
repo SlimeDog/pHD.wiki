@@ -40,7 +40,6 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 <tr><td> database.db    </td><td> SQLITE database (storage-type:SQLITE ; see schema below) </td></tr>
 <tr><td> database.yml   </td><td> YAML database (storage-type:YAML) </td></tr>
 <tr><td> messages.yml   </td><td> Localizable in-game and console messages </td></tr>
-<tr><td> playerUUID.yml </td><td> YAML player-UUID mapping (storage-type:YAML) </td></tr>
 </table>
 
 ### SQLITE schema
@@ -71,13 +70,4 @@ CREATE TABLE phd_player (
 
 CREATE INDEX phd_player_pindex ON phd_player ( player_UUID );
 CREATE INDEX phd_player_hindex ON phd_player ( hologram_name, hologram_type );
-
-CREATE TABLE phd_playerUUID (
-        player_UUID VARCHAR(36) UNIQUE NOT NULL,
-        player_name VARCHAR(16) NOT NULL,
-        PRIMARY KEY (player_name, player_UUID)
-        );
-
-CREATE INDEX phd_playerUUIDmap_UUID ON phd_playerUUID ( player_UUID );
-CREATE INDEX phd_playerUUIDmap_name ON phd_playerUUID ( player_name );
 ```
