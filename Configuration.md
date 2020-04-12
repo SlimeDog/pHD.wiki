@@ -13,6 +13,7 @@ The configuration options may be changed to reflect your preferences
 <tr><td> storage-type </td><td> SQLITE </td><td> Data storage may be either SQLITE or YAML. SQLITE will provide better performance on larger installations. </td></tr>
 <tr><td> check-for-updates </td><td> true </td><td> If you do not want available updates announced in the console log, you may disable it. </td></tr>
 <tr><td> enable-metrics </td><td> true </td><td> By default, the plugins collects and transmits anonymous statistics to bstats.org. Data collection may be disabled here, or generally in the bStats/config.yml.</td></tr>
+<tr><td> debug </td><td> false </td><td> This will print a large amount of debugging information to the console/log. Recommendation: Leave this false unless specifically requested by the pHD support team. </td></tr>
 </table>
 
 **Recommendation**: Save a backup of the file before you change it.
