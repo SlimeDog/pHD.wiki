@@ -15,5 +15,5 @@ Any message may be changed to reflect your locale, preferences, and server style
 
 The messages file must contain [valid YAML](http://www.yamllint.com).
 
-&#128681; Errors in the messages file will cause **pHD** to be disabled.
+&#128681; YAML errors in the messages file will cause **pHD** to be disabled.
 Check the log, correct the errors and restart the server.
