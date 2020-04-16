@@ -25,5 +25,5 @@ The configuration options may be changed to reflect your preferences
 
 The configuration file must contain [valid YAML](http://www.yamllint.com).
 
-&#128681; Errors in the configuration will cause **pHD** to be disabled.
+&#128681; YAML errors in the configuration will cause **pHD** to be disabled.
 Check the log, correct the errors and restart the server.
