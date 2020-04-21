@@ -14,12 +14,14 @@ If **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permis
 
 If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)** or **[MultiWorld](https://www.spigotmc.org/resources/multiworld.67747/)** is enabled, **pHD** loads after, and processes relevant world manager events, to ensure that all holograms in all worlds are registered.
 
+<!--
 ### Build platform
 
 <table>
 <tr><td><b>Java</b></td><td><b>Maven</b></td><td><b>Spigot</b></td><td><b>HD</b></tr>
 <tr><td> 1.8.0_201 </td><td> 3.6.0 </td><td> 1.15.2 </td><td> 2.4.2 </td></tr>
 </table>
+-->
 
 ### Certification platforms
 
