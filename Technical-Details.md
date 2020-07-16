@@ -23,7 +23,7 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 </table>
 -->
 
-### Certification platforms
+### Certification platforms for pHD 1.0.1
 
 <table>
 <tr><td><b>Java</b></td><td><b>Spigot</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
