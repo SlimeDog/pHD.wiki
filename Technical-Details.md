@@ -21,7 +21,6 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 <tr><td><b>Java</b></td><td><b>Maven</b></td><td><b>Spigot</b></td><td><b>HD</b></tr>
 <tr><td> 1.8.0_201 </td><td> 3.6.0 </td><td> 1.15.2 </td><td> 2.4.2 </td></tr>
 </table>
--->
 
 ### Certification platforms for pHD 1.0.0
 
@@ -30,6 +29,15 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 <tr><td> 11.0.6 </td><td> 1.15.2 (2665) </td><td> 2.4.1 </td><td> 4.5.0 </td><td> 2.0.26-b1871 </td><td> 5.0.72 </td><td> 4.1.1-b777 </td></tr>
 <tr><td> 11.0.6 </td><td> 1.14.4 final  </td><td> 2.4.1 </td><td> 4.5.0 </td><td> 2.0.25-b1784 </td><td> 5.0.72 </td><td> 4.1.1-b777 </td></tr>
 <tr><td> 11.0.6 </td><td> 1.13.2 final  </td><td> 2.4.1 </td><td> 4.5.0 </td><td> 2.0.25-b1743 </td><td> 5.0.72 </td><td> 4.1.0-b773 </td></tr>
+</table>
+-->
+
+### Certification platforms for pHD 1.0.4
+
+<table>
+<tr><td><b>Java</b></td><td><b>Spigot</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
+<tr><td> 11.0.8 </td><td> 1.16.1 (2830) </td><td> 2.4.4-b153 </td><td> 4.6.0-b464 </td><td> 2.0.27-b2067 </td><td> 5.1.79 </td><td> 4.1.1-b777 </td></tr>
+<tr><td> 11.0.8 </td><td> 1.15.2 (2703) </td><td> 2.4.4-b153 </td><td> 4.6.0-b464 </td><td> 2.0.27-b2067 </td><td> 5.1.79 </td><td> 4.1.1-b777 </td></tr>
 </table>
 
 &#128681; Reminder: Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
