@@ -25,10 +25,12 @@ Supported data storage types include SQLITE (default) and YAML. Conversion betwe
 ***
 
 ### Version Support
-**pHD 1.0.4** was certified for **Spigot** **1.15.2** and **1.16.1**; with **[HolographicDisplays 2.4.4-b153](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b464](https://www.spigotmc.org/resources/protocollib.1997/history)**.
+**pHD 1.0.4** was certified for **Spigot** **1.16.2** with **[HolographicDisplays 2.4.5-b157](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b464](https://www.spigotmc.org/resources/protocollib.1997/history)**.
 **pHD 1.0.4** will be re-certified with production releases of the dependencies, when available.
 
-**pHD 1.0.0** was certified for **Spigot** **1.13.2** and **1.14.4**; with **[HolographicDisplays 2.4.1](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.5.0](https://www.spigotmc.org/resources/protocollib.1997/history)**.
+**pHD 1.0.4** was certified for **Spigot** **1.15.2** and **1.16.1** with **[HolographicDisplays 2.4.4-b153](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b464](https://www.spigotmc.org/resources/protocollib.1997/history)**.
+
+**pHD 1.0.0** was certified for **Spigot** **1.13.2** and **1.14.4** with **[HolographicDisplays 2.4.1](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.5.0](https://www.spigotmc.org/resources/protocollib.1997/history)**.
 
 Based on _ad hoc_ usage, subsequent
 **HolographicDisplays development** and **ProtocolLib development** releases are also compatible, but they are not certified.
