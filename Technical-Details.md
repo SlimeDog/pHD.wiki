@@ -36,6 +36,7 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 
 <table>
 <tr><td><b>Java</b></td><td><b>Spigot</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
+<tr><td> 11.0.8 </td><td> 1.16.2 (2860) </td><td> 2.4.5-b157 </td><td> 4.6.0-b464 </td><td> 2.0.27-b2100 </td><td> 5.1.93 </td><td> 4.1.1-b787 </td></tr>
 <tr><td> 11.0.8 </td><td> 1.16.1 (2830) </td><td> 2.4.4-b153 </td><td> 4.6.0-b464 </td><td> 2.0.27-b2067 </td><td> 5.1.79 </td><td> 4.1.1-b777 </td></tr>
 <tr><td> 11.0.8 </td><td> 1.15.2 (2703) </td><td> 2.4.4-b153 </td><td> 4.6.0-b464 </td><td> 2.0.27-b2067 </td><td> 5.1.79 </td><td> 4.1.1-b777 </td></tr>
 </table>
