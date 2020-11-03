@@ -35,7 +35,8 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 ### Certification platforms for pHD 1.0.4
 
 <table>
-<tr><td><b>Java</b></td><td><b>Spigot</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
+<tr><td><b>Java</b></td><td><b>Spigot (Jenkins)</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
+<tr><td> 11.0.9 </td><td> 1.16.4 (2941) </td><td> 2.4.5-b161 </td><td> 4.6.0-b482 </td><td> 2.0.27-b2161 </td><td> 5.2.23 </td><td> 4.2.3-b816 </td></tr>
 <tr><td> 11.0.8 </td><td> 1.16.3 (2913) </td><td> 2.4.5-b157 </td><td> 4.6.0-b478 </td><td> 2.0.27-b2113 </td><td> 5.1.107 </td><td> 4.1.1-b789 </td></tr>
 <tr><td> 11.0.8 </td><td> 1.16.2 (2860) </td><td> 2.4.5-b157 </td><td> 4.6.0-b464 </td><td> 2.0.27-b2100 </td><td> 5.1.93 </td><td> 4.1.1-b787 </td></tr>
 <tr><td> 11.0.8 </td><td> 1.16.1 (2830) </td><td> 2.4.4-b153 </td><td> 4.6.0-b464 </td><td> 2.0.27-b2067 </td><td> 5.1.79 </td><td> 4.1.1-b777 </td></tr>
