@@ -26,20 +26,19 @@ Supported data storage types include SQLITE (default) and YAML. Conversion betwe
 
 ### Version Support
 **pHD 1.0.4** was certified for **Spigot** **1.16.4** with **[HolographicDisplays 2.4.5-b161](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b482](https://ci.dmulloy2.net/job/ProtocolLib/)**.
-**pHD 1.0.4** will be re-certified with production releases of the dependencies, when available.
 
-**pHD 1.0.4** was certified for **Spigot** **1.16.3** with **[HolographicDisplays 2.4.5-b157](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b478](https://ci.dmulloy2.net/job/ProtocolLib/)**.
+**pHD 1.0.4** was certified for **Paper** **1.16.4** with **[HolographicDisplays 2.4.6-b163](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b492](https://ci.dmulloy2.net/job/ProtocolLib/)**.
 
-**pHD 1.0.4** was certified for **Spigot** **1.16.2** with **[HolographicDisplays 2.4.5-b157](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b464](https://ci.dmulloy2.net/job/ProtocolLib/)**.
+**pHD 1.0.4** will be re-certified with production releases of the listed dependencies, when available.
 
-**pHD 1.0.4** was certified for **Spigot** **1.15.2** and **1.16.1** with **[HolographicDisplays 2.4.4-b153](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b464](https://ci.dmulloy2.net/job/ProtocolLib/)**.
+**pHD 1.0.4** was certified for **Spigot** **1.15.2** with **[HolographicDisplays 2.4.4-b153](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b464](https://ci.dmulloy2.net/job/ProtocolLib/)**.
 
 **pHD 1.0.0** was certified for **Spigot** **1.13.2** and **1.14.4** with **[HolographicDisplays 2.4.1](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.5.0](https://www.spigotmc.org/resources/protocollib.1997/history)**.
 
 Based on _ad hoc_ usage, subsequent
 **HolographicDisplays development** and **ProtocolLib development** releases are also compatible, but they are not certified.
 
-**pHD** may or may not work on previous Spigot releases or non-Spigot variants.
+**pHD** may or may not work on previous Spigot releases or other non-Spigot variants.
 
 <!--
 **HolographicDisplays 2.3.2** and **HolographicDisplays 2.4.0** should work with compatible Spigot releases,
