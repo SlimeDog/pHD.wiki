@@ -29,7 +29,9 @@ Supported data storage types include SQLITE (default) and YAML. Conversion betwe
 
 **pHD 1.0.4** was certified for **Paper** **1.16.4** with **[HolographicDisplays 2.4.6-b163](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b492](https://ci.dmulloy2.net/job/ProtocolLib/)**.
 
+<!--
 **pHD 1.0.4** will be re-certified with production releases of the listed dependencies, when available.
+-->
 
 **pHD 1.0.4** was certified for **Spigot** **1.15.2** with **[HolographicDisplays 2.4.4-b153](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b464](https://ci.dmulloy2.net/job/ProtocolLib/)**.
 
