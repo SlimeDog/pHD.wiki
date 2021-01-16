@@ -18,6 +18,8 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>MC version</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
+<tr><td> 2021-01-15 </td><td> 11.0.9 </td><td> Paper 1.16.5-418 </td><td> 2.4.6-b163 </td><td> 4.6.0-b492 </td><td> 2.0.27-b2222 </td><td> 5.2.84 </td><td> 4.2.3-b821 </td></tr>
+<tr><td> 2021-01-15 </td><td> 11.0.9 </td><td> Spigot 1.16.5-2991 </td><td> 2.4.6-b163 </td><td> 4.6.0-b492 </td><td> 2.0.27-b2222 </td><td> 5.2.84 </td><td> 4.2.3-b821 </td></tr>
 <tr><td> 2021-01-06 </td><td> 11.0.9 </td><td> Paper 1.16.4-392 </td><td> 2.4.6-b163 </td><td> 4.6.0-b492 </td><td> 2.0.27-b2218 </td><td> 5.2.77 </td><td> 4.2.3-b821 </td></tr>
 <tr><td> 2021-01-06 </td><td> 11.0.9 </td><td> Spigot 1.16.4-2979 </td><td> 2.4.6-b163 </td><td> 4.6.0-b492 </td><td> 2.0.27-b2218 </td><td> 5.2.77 </td><td> 4.2.3-b821 </td></tr>
 <tr><td> 2020-10-13 </td><td> 11.0.9 </td><td> Spigot 1.16.4-2941 </td><td> 2.4.5-b161 </td><td> 4.6.0-b482 </td><td> 2.0.27-b2161 </td><td> 5.2.23 </td><td> 4.2.3-b816 </td></tr>
