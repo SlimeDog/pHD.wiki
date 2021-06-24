@@ -25,9 +25,9 @@ Supported data storage types include SQLITE (default) and YAML. Conversion betwe
 ***
 
 ### Version Support
-**pHD 1.0.4** was certified for **Spigot** **1.16.4** and **1.16.5** with **[HolographicDisplays 2.4.5-b161](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b482](https://ci.dmulloy2.net/job/ProtocolLib/)** and re-certified with **[HolographicDisplays 2.4.6-b163](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b492](https://ci.dmulloy2.net/job/ProtocolLib/)**.
+**pHD 1.1.0** was certified for **Spigot** **1.17** and **Paper** **1.17** with **[HolographicDisplays 2.4.8-b178](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.7.0-b521](https://ci.dmulloy2.net/job/ProtocolLib/)**.
 
-**pHD 1.0.4** was certified for **Paper** **1.16.4** and **1.16.5** with **[HolographicDisplays 2.4.6-b163](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b492](https://ci.dmulloy2.net/job/ProtocolLib/)**.
+**pHD 1.0.4** was certified for **Spigot** **1.16.5** and **Paper** **1.16.5** with **[HolographicDisplays 2.4.6-b163](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b492](https://ci.dmulloy2.net/job/ProtocolLib/)**.
 
 <!--
 **pHD 1.0.4** will be re-certified with production releases of the listed dependencies, when available.
