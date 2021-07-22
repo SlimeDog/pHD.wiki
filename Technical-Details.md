@@ -18,8 +18,10 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
-<tr><td> 2021-06-24 </td><td> 16.0.1 </td><td> Paper 1.17-3161 </td><td> 2.4.8-b178 </td><td> 4.7.0-b521 </td><td> 2.0.28-b2329 </td><td> 5.3.48 </td><td> 4.3.1-b847 </td></tr>
-<tr><td> 2021-06-24 </td><td> 16.0.1 </td><td> Spigot 1.17-45 </td><td> 2.4.8-b178 </td><td> 4.7.0-b521 </td><td> 2.0.28-b2329 </td><td> 5.3.48 </td><td> 4.3.1-b847 </td></tr>
+<tr><td> 2021-06-24 </td><td> 16.0.2 </td><td> Paper 1.17.1-119 </td><td> 2.4.9-b179 </td><td> 4.7.0-b530 </td><td> 2.0.28-b2358 </td><td> 5.3.53 </td><td> 4.3.1-b856 </td></tr>
+<tr><td> 2021-06-24 </td><td> 16.0.2 </td><td> Spigot 1.17.1-3198 </td><td> 2.4.9-b179 </td><td> 4.7.0-b530 </td><td> 2.0.28-b2358 </td><td> 5.3.53 </td><td> 4.3.1-b856 </td></tr>
+<tr><td> 2021-06-24 </td><td> 16.0.1 </td><td> Paper 1.17-45 </td><td> 2.4.8-b178 </td><td> 4.7.0-b521 </td><td> 2.0.28-b2329 </td><td> 5.3.48 </td><td> 4.3.1-b847 </td></tr>
+<tr><td> 2021-06-24 </td><td> 16.0.1 </td><td> Spigot 1.17-3161 </td><td> 2.4.8-b178 </td><td> 4.7.0-b521 </td><td> 2.0.28-b2329 </td><td> 5.3.48 </td><td> 4.3.1-b847 </td></tr>
 </table>
 
 ### Certification platforms for pHD 1.0.4
