@@ -55,6 +55,7 @@ but only **HolographicDisplays 2.4.1** has been certified.
 
 ### Metrics
 By default, **pHD** collects and transmits anonymous statistics to **bStats**.
+<!--
 These data include:
 * a unique anonymous identifier for the server
 * the server operating system, version, and architecture
@@ -64,7 +65,7 @@ These data include:
 * the server mode: online or offline
 * the number of players online
 * the **pHD** version
-
+-->
 Data collection may be disabled in the configuration, or generally in the **bStats** configuration.
 
 We appreciate these usage statistics, and hope that you will leave them enabled.
