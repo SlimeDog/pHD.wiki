@@ -20,6 +20,7 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
+<tr><td> 2022-03-05 </td><td> 17.0.2 </td><td> Spigot 1.18.2-3450 </td><td> 3.0.0-b204 </td><td> 4.8.0-b547 </td><td> 2.0.29-b2491 </td><td> 5.4.9  </td><td> 4.3.2-b868 </td></tr>
 <tr><td> 2022-02-05 </td><td> 17.0.2 </td><td> Paper 1.18.1-184   </td><td> 3.0.0-b197 </td><td> 4.8.0-b540 </td><td> 2.0.29-b2462 </td><td> 5.3.98 </td><td> 4.3.2-b868 </td></tr>
 <tr><td> 2022-02-05 </td><td> 17.0.2 </td><td> Spigot 1.18.1-3423 </td><td> 3.0.0-b197 </td><td> 4.8.0-b540 </td><td> 2.0.29-b2462 </td><td> 5.3.98 </td><td> 4.3.2-b868 </td></tr>
 </table>
