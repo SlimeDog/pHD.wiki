@@ -1,8 +1,9 @@
 ![pHD ▪ An intelligent manager for HolographicDisplays](https://user-images.githubusercontent.com/17748923/78174761-a2540180-740e-11ea-911b-71d5ffc63910.png)
 
 The [current default configuration file](https://github.com/SlimeDog/pHD/blob/master/src/main/resources/config.yml) may be found on [GitHub](https://github.com/SlimeDog/pHD/blob/master/src/main/resources/config.yml).
+The configuration options may be changed to reflect your preferences'
 
-The configuration options may be changed to reflect your preferences
+### Configuration parameters
 <table>
 <tr><td><b>parameter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></td><td><b>default</b></td><td><b>description</b></td></tr>
 <tr><td> defaults.activation-distance </td><td> 20 </td><td> The distance at which a hologram may be seen, in blocks. </td></tr>
