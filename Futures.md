@@ -1,8 +1,8 @@
-![pHD ▪ An intelligent manager for HolographicDisplays](https://user-images.githubusercontent.com/17748923/78174761-a2540180-740e-11ea-911b-71d5ffc63910.png)
+![pHD ▪ Display holograms with intelligence](https://user-images.githubusercontent.com/17748923/162773752-f15a12be-5789-4dc6-aea4-423ae9ef7660.png)
 
 ### DecentHolograms Support
 
-We are investigating support for [DecentHolograms](https://www.spigotmc.org/resources/decent-holograms-1-8-1-18-papi-support-no-dependencies.96927/), a new and increasingly popular alternative to HolographicDisplays. You can follow along with our [tracking issue](https://github.com/SlimeDog/pHD/issues/4).
+We are investigating support for [DecentHolograms](https://www.spigotmc.org/resources/96927/), a new and increasingly popular alternative to HolographicDisplays. You can follow along with our [tracking issue](https://github.com/SlimeDog/pHD/issues/4).
 
 ### Dependencies Support
 
