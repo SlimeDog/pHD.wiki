@@ -1,4 +1,4 @@
-![pHD ▪ Display holograms with intelligence](https://user-images.githubusercontent.com/17748923/162773752-f15a12be-5789-4dc6-aea4-423ae9ef7660.png)
+![pHD ▪ Manage holograms with intelligence](https://user-images.githubusercontent.com/17748923/162808644-ed963a10-12da-47a1-ab59-8e6b51858792.png)
 
 ### Frequently Asked Questions
 
