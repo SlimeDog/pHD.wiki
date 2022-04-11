@@ -1,4 +1,4 @@
-![pHD ▪ An intelligent manager for HolographicDisplays](https://user-images.githubusercontent.com/17748923/78174761-a2540180-740e-11ea-911b-71d5ffc63910.png)
+![pHD ▪ Display holograms with intelligence](https://user-images.githubusercontent.com/17748923/162773752-f15a12be-5789-4dc6-aea4-423ae9ef7660.png)
 
 The [current default configuration file](https://github.com/SlimeDog/pHD/blob/master/src/main/resources/config.yml) may be found on [GitHub](https://github.com/SlimeDog/pHD/blob/master/src/main/resources/config.yml).
 The configuration options may be changed to reflect your preferences'
