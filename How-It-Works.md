@@ -1,9 +1,7 @@
-![pHD ▪ Display holograms with intelligence](https://user-images.githubusercontent.com/17748923/162773752-f15a12be-5789-4dc6-aea4-423ae9ef7660.png)
+![pHD ▪ Manage holograms with intelligence](https://user-images.githubusercontent.com/17748923/162808644-ed963a10-12da-47a1-ab59-8e6b51858792.png)
 
-Vanilla **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)** shows holograms whenever a player is within the standard Minecraft view distance.
-
-**pHD** replaces **[HolographicDisplays:LineTrackerManager](https://github.com/filoghost/HolographicDisplays/blob/master/plugin/src/main/java/me/filoghost/holographicdisplays/plugin/hologram/tracking/LineTrackerManager.java)** with a modified version, in order to manage individual hologram visibility.
-
+Vanilla hologram managers display holograms whenever a player is within the standard Minecraft view distance.
+**pHD** adds capabilities to manage individual hologram visibility.
 **pHD** does not modify the content of the holograms themselves.
 
 ### Display types
