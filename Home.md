@@ -51,7 +51,7 @@ Supported data storage types include SQLITE (default) and YAML. Conversion betwe
 Based on _ad hoc_ usage, subsequent
 **HolographicDisplays development** and **ProtocolLib development** releases are also compatible, but they are not certified.
 
-**pHD** may or may not work on previous Spigot releases or other non-Spigot variants.
+**pHD** will not be backported to support previous Spigot/Paper releases or other non-Spigot variants; please don't ask.
 
 <!--
 **HolographicDisplays 2.3.2** and **HolographicDisplays 2.4.0** should work with compatible Spigot releases,
