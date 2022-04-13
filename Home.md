@@ -1,7 +1,7 @@
 ![pHD ▪ Manage holograms with intelligence](https://user-images.githubusercontent.com/17748923/162808644-ed963a10-12da-47a1-ab59-8e6b51858792.png)
 
 ### Overview
-Vanilla hologram managers display holograms whenever a player is within the standard Minecraft view distance.
+Vanilla hologram providers display holograms whenever a player is within the standard Minecraft view distance.
 **pHD** adds capabilities to manage individual hologram visibility. 
 It adds fine control over hologram visibility and duration, plus permission-based restrictions.
 **pHD** does not modify the content of the holograms themselves.
