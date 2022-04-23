@@ -1,5 +1,9 @@
 ![pHD ▪ Manage holograms with intelligence](https://user-images.githubusercontent.com/17748923/162808644-ed963a10-12da-47a1-ab59-8e6b51858792.png)
 
+Supported Hologram providers: <br> 
+&mdash; **[DecentHolograms](https://www.spigotmc.org/resources/96927/)** <br> 
+&mdash; **[HolographicDisplays](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)**
+
 ### Overview
 Vanilla hologram providers display holograms whenever a player is within the standard Minecraft view distance.
 **pHD** adds capabilities to manage individual hologram visibility. 
