@@ -4,13 +4,15 @@
 ⚠️ **pHD** replaces **[HolographicDisplays:LineTrackerManager](https://github.com/filoghost/HolographicDisplays/blob/master/plugin/src/main/java/me/filoghost/holographicdisplays/plugin/hologram/tracking/LineTrackerManager.java)** with a modified version, in order to manage individual hologram visibility.
 -->
 
-### Soft dependencies
+### Dependencies
 
-One of the supported hologram providers: <br>
+One of the supported hologram providers must be enabled: <br>
 &mdash; **[DecentHolograms](https://www.spigotmc.org/resources/96927/)** <br>
 &mdash; **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)**
 
-&mdash; **[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)** to manage hologram visibility.
+&mdash; **[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)** to manage hologram visibility
+
+### Soft dependencies
 
 &mdash; If **[Citizens](https://dev.bukkit.org/projects/citizens/)** is enabled, **pHD** ensures that player NPCs do not trigger the hologram visibility logic. <br>
 &mdash; If **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** is enabled, **pHD** uses **LuckPerms** data to populate tab-completion for the permission option. <br>
