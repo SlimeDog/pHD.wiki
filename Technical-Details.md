@@ -4,19 +4,17 @@
 ⚠️ **pHD** replaces **[HolographicDisplays:LineTrackerManager](https://github.com/filoghost/HolographicDisplays/blob/master/plugin/src/main/java/me/filoghost/holographicdisplays/plugin/hologram/tracking/LineTrackerManager.java)** with a modified version, in order to manage individual hologram visibility.
 -->
 
-### Dependencies
-
-**[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)** generates the holograms that are managed by **pHD**.
-
-**HolographicDisplays** requires **[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)** to modify hologram visibility.
-
 ### Soft dependencies
 
-If **[Citizens](https://dev.bukkit.org/projects/citizens/)** is enabled, **pHD** ensures that player NPCs do not trigger the hologram visibility logic.
+One of the supported hologram providers: <br>
+&mdash; **[DecentHolograms](https://www.spigotmc.org/resources/96927/)** <br>
+&mdash; **[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)**
 
-If **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** is enabled, **pHD** uses **LuckPerms** data to populate tab-completion for the permission option.
+&mdash; **[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)** to manage hologram visibility.
 
-If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)** or **[MultiWorld](https://www.spigotmc.org/resources/multiworld.67747/)** is enabled, **pHD** loads after, and processes relevant world manager events, to ensure that all holograms in all worlds are registered.
+&mdash; If **[Citizens](https://dev.bukkit.org/projects/citizens/)** is enabled, **pHD** ensures that player NPCs do not trigger the hologram visibility logic. <br>
+&mdash; If **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** is enabled, **pHD** uses **LuckPerms** data to populate tab-completion for the permission option. <br>
+&mdash; If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)** or **[MultiWorld](https://www.spigotmc.org/resources/multiworld.67747/)** is enabled, **pHD** loads after, and processes relevant world manager events, to ensure that all holograms in all worlds are registered.
 
 ### Certification platforms for pHD 1.3.0 <br>
 DH = DecentHolograms <br>
