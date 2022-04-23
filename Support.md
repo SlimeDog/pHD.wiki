@@ -9,7 +9,7 @@ open an [issue](https://github.com/SlimeDog/pHD/issues) and follow the templates
 We will address it quickly, and GitHub provides clear, threaded issue tracking.
 
 &#128681; Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
-Please update to a certified **pHD** and **Spigot** release before proceeding.
+Please update to a certified **pHD** and **Minecraft** release before proceeding.
 
 ### Help understanding features, installation, and configuration
 
