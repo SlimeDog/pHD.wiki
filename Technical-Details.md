@@ -18,6 +18,16 @@ If **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permis
 
 If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)** or **[MultiWorld](https://www.spigotmc.org/resources/multiworld.67747/)** is enabled, **pHD** loads after, and processes relevant world manager events, to ensure that all holograms in all worlds are registered.
 
+### Certification platforms for pHD 1.3.0 <br>
+DH = DecentHolograms <br>
+HD = HolographicDisplays
+<table>
+<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td><b>DH</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
+<tr><td> 2022-05-23 </td><td> 17.0.3 </td><td> Paper 1.18.2-302   </td><td> 2.3.1 </td><td> 3.0.0-b207 </td><td> 5.0.0-b553 </td><td> 2.0.29-b2532 </td><td> 5.4.18 </td><td> 4.3.2-b870 </td></tr>
+<tr><td> 2022-05-23 </td><td> 17.0.3 </td><td> Spigot 1.18.2-3482 </td><td> 2.3.1 </td><td> 3.0.0-b207 </td><td> 5.0.0-b553 </td><td> 2.0.29-b2532 </td><td> 5.4.18 </td><td> 4.3.2-b870 </td></tr>
+</table>
+
+<!--
 ### Certification platforms for pHD 1.2.2
 
 <table>
@@ -28,7 +38,6 @@ If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)*
 <tr><td> 2022-02-05 </td><td> 17.0.2 </td><td> Spigot 1.18.1-3423 </td><td> 3.0.0-b197 </td><td> 4.8.0-b540 </td><td> 2.0.29-b2462 </td><td> 5.3.98 </td><td> 4.3.2-b868 </td></tr>
 </table>
 
-<!--
 ### Certification platforms for pHD 1.2.1
 
 <table>
