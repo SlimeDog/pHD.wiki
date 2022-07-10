@@ -18,6 +18,15 @@ One of the supported hologram providers must be enabled: <br>
 &mdash; If **[LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)** is enabled, **pHD** uses **LuckPerms** data to populate tab-completion for the permission option. <br>
 &mdash; If **[Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/)** or **[MultiWorld](https://www.spigotmc.org/resources/multiworld.67747/)** is enabled, **pHD** loads after, and processes relevant world manager events, to ensure that all holograms in all worlds are registered.
 
+### Certification platforms for pHD 1.4.0 <br>
+DH = DecentHolograms <br>
+HD = HolographicDisplays
+<table>
+<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td><b>DH</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
+<tr><td> 2022-07-10 </td><td> 17.0.3 </td><td> Paper 1.19-58      </td><td> 2.4.2 </td><td>            </td><td> 5.0.0-b575 </td><td> 2.0.30-b2606 </td><td> 5.4.30 </td><td> 4.3.2-b870 </td></tr>
+<tr><td> 2022-07-10 </td><td> 17.0.3 </td><td> Spigot 1.19-3550   </td><td> 2.4.2 </td><td>            </td><td> 5.0.0-b575 </td><td> 2.0.30-b2606 </td><td> 5.4.30 </td><td> 4.3.2-b870 </td></tr>
+</table>
+
 ### Certification platforms for pHD 1.3.0 <br>
 DH = DecentHolograms <br>
 HD = HolographicDisplays
