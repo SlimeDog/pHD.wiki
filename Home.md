@@ -30,6 +30,8 @@ Supported data storage types include SQLITE (default) and YAML. Conversion betwe
 ***
 
 ### Version Support
+**pHD 1.5.0** was certified for **Spigot** **1.19.2** and **Paper** **1.19.2** with **[DecentHolograms 2.5.3](https://www.spigotmc.org/resources/96927/)** or **[HolographicDisplays 3.0.0-b226](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)**, and **[ProtocolLib 5.0.0-b600](http://ci.dmulloy2.net/job/ProtocolLib/)**.
+
 **pHD 1.4.0** was certified for **Spigot** **1.19.2** and **Paper** **1.19.2** with **[DecentHolograms 2.4.2](https://www.spigotmc.org/resources/96927/)** and **[ProtocolLib 5.0.0-b588](http://ci.dmulloy2.net/job/ProtocolLib/)**.
 
 **pHD 1.4.0** was certified for **Spigot** **1.19.1** and **Paper** **1.19.1** with **[DecentHolograms 2.4.2](https://www.spigotmc.org/resources/96927/)** and **[ProtocolLib 5.0.0-b584](http://ci.dmulloy2.net/job/ProtocolLib/)**.
