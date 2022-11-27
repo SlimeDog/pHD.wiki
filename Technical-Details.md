@@ -23,6 +23,8 @@ DH = DecentHolograms <br>
 HD = HolographicDisplays
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td><b>DH</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
+<tr><td> 2022-11-27 </td><td> 19     </td><td> Paper 1.19.2-298   </td><td> 2.7.7 </td><td> 3.0.1-b239 </td><td> 5.0.0-b605 </td><td> 2.0.30-b2769 </td><td> 5.4.53 </td><td> 4.3.2-b870 </td></tr>
+<tr><td> 2022-11-27 </td><td> 19     </td><td> Spigot 1.19.2-3608 </td><td> 2.7.7 </td><td> 3.0.1-b239 </td><td> 5.0.0-b605 </td><td> 2.0.30-b2769 </td><td> 5.4.53 </td><td> 4.3.2-b870 </td></tr>
 <tr><td> 2022-08-27 </td><td> 17.0.4 </td><td> Paper 1.19.2-134   </td><td> 2.5.3 </td><td> 3.0.0-b226 </td><td> 5.0.0-b600 </td><td> 2.0.30-b2673 </td><td> 5.4.41 </td><td> 4.3.2-b870 </td></tr>
 <tr><td> 2022-08-27 </td><td> 17.0.4 </td><td> Spigot 1.19.2-3576 </td><td> 2.5.3 </td><td> 3.0.0-b226 </td><td> 5.0.0-b600 </td><td> 2.0.30-b2673 </td><td> 5.4.41 </td><td> 4.3.2-b870 </td></tr>
 </table>
@@ -34,10 +36,6 @@ HD = HolographicDisplays
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td><b>DH</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
 <tr><td> 2022-07-28 </td><td> 17.0.4 </td><td> Paper 1.19.2-113   </td><td> 2.4.2 </td><td>            </td><td> 5.0.0-b588 </td><td> 2.0.30-b2663 </td><td> 5.4.41 </td><td> 4.3.2-b870 </td></tr>
 <tr><td> 2022-07-28 </td><td> 17.0.4 </td><td> Spigot 1.19.2-3564 </td><td> 2.4.2 </td><td>            </td><td> 5.0.0-b588 </td><td> 2.0.30-b2663 </td><td> 5.4.41 </td><td> 4.3.2-b870 </td></tr>
-<tr><td> 2022-07-28 </td><td> 17.0.4 </td><td> Paper 1.19.1-86    </td><td> 2.4.2 </td><td>            </td><td> 5.0.0-b584 </td><td> 2.0.30-b2655 </td><td> 5.4.35 </td><td> 4.3.2-b870 </td></tr>
-<tr><td> 2022-07-28 </td><td> 17.0.4 </td><td> Spigot 1.19.1-3555 </td><td> 2.4.2 </td><td>            </td><td> 5.0.0-b584 </td><td> 2.0.30-b2655 </td><td> 5.4.35 </td><td> 4.3.2-b870 </td></tr>
-<tr><td> 2022-07-10 </td><td> 17.0.3 </td><td> Paper 1.19-58      </td><td> 2.4.2 </td><td>            </td><td> 5.0.0-b575 </td><td> 2.0.30-b2606 </td><td> 5.4.30 </td><td> 4.3.2-b870 </td></tr>
-<tr><td> 2022-07-10 </td><td> 17.0.3 </td><td> Spigot 1.19-3550   </td><td> 2.4.2 </td><td>            </td><td> 5.0.0-b575 </td><td> 2.0.30-b2606 </td><td> 5.4.30 </td><td> 4.3.2-b870 </td></tr>
 </table>
 
 ### Certification platforms for pHD 1.3.0 <br>
@@ -45,39 +43,9 @@ DH = DecentHolograms <br>
 HD = HolographicDisplays
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td><b>DH</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
-<tr><td> 2022-06-19 </td><td> 17.0.3 </td><td> Paper 1.19-28      </td><td> 2.4.2 </td><td>            </td><td> 5.0.0-b569 </td><td> 2.0.30-b2581 </td><td> 5.4.30 </td><td> 4.3.2-b870 </td></tr>
-<tr><td> 2022-06-19 </td><td> 17.0.3 </td><td> Spigot 1.19-3534   </td><td> 2.4.2 </td><td>            </td><td> 5.0.0-b569 </td><td> 2.0.30-b2581 </td><td> 5.4.30 </td><td> 4.3.2-b870 </td></tr>
 <tr><td> 2022-05-25 </td><td> 17.0.3 </td><td> Paper 1.18.2-302   </td><td> 2.3.1 </td><td> 3.0.0-b209 </td><td> 5.0.0-b553 </td><td> 2.0.29-b2532 </td><td> 5.4.18 </td><td> 4.3.2-b870 </td></tr>
 <tr><td> 2022-05-25 </td><td> 17.0.3 </td><td> Spigot 1.18.2-3482 </td><td> 2.3.1 </td><td> 3.0.0-b209 </td><td> 5.0.0-b553 </td><td> 2.0.29-b2532 </td><td> 5.4.18 </td><td> 4.3.2-b870 </td></tr>
 </table>
-
-<!--
-### Certification platforms for pHD 1.2.2
-
-<table>
-<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
-<tr><td> 2022-03-06 </td><td> 17.0.2 </td><td> Paper 1.18.2-216   </td><td> 3.0.0-b204 </td><td> 4.8.0-b547 </td><td> 2.0.29-b2491 </td><td> 5.4.9  </td><td> 4.3.2-b868 </td></tr>
-<tr><td> 2022-03-05 </td><td> 17.0.2 </td><td> Spigot 1.18.2-3450 </td><td> 3.0.0-b204 </td><td> 4.8.0-b547 </td><td> 2.0.29-b2491 </td><td> 5.4.9  </td><td> 4.3.2-b868 </td></tr>
-<tr><td> 2022-02-05 </td><td> 17.0.2 </td><td> Paper 1.18.1-184   </td><td> 3.0.0-b197 </td><td> 4.8.0-b540 </td><td> 2.0.29-b2462 </td><td> 5.3.98 </td><td> 4.3.2-b868 </td></tr>
-<tr><td> 2022-02-05 </td><td> 17.0.2 </td><td> Spigot 1.18.1-3423 </td><td> 3.0.0-b197 </td><td> 4.8.0-b540 </td><td> 2.0.29-b2462 </td><td> 5.3.98 </td><td> 4.3.2-b868 </td></tr>
-</table>
-
-### Certification platforms for pHD 1.2.1
-
-<table>
-<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
-<tr><td> 2022-02-03 </td><td> 17.0.2 </td><td> Paper 1.18.1-184   </td><td> 3.0.0-b194 </td><td> 4.8.0-b540 </td><td> 2.0.29-b2462 </td><td> 5.3.98 </td><td> 4.3.2-b868 </td></tr>
-<tr><td> 2022-02-03 </td><td> 17.0.2 </td><td> Spigot 1.18.1-3423 </td><td> 3.0.0-b194 </td><td> 4.8.0-b540 </td><td> 2.0.29-b2462 </td><td> 5.3.98 </td><td> 4.3.2-b868 </td></tr>
-</table>
-
-### Certification platforms for pHD 1.2.0
-
-<table>
-<tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
-<tr><td> 2022-01-14 </td><td> 17.0.1 </td><td> Paper 1.18.1-152   </td><td> 3.0.0-b191 </td><td> 4.8.0-b540 </td><td> 2.0.29-b2448 </td><td> 5.3.98 </td><td> 4.3.2-b867 </td></tr>
-<tr><td> 2022-01-14 </td><td> 17.0.1 </td><td> Spigot 1.18.1-3403 </td><td> 3.0.0-b191 </td><td> 4.8.0-b540 </td><td> 2.0.29-b2448 </td><td> 5.3.98 </td><td> 4.3.2-b867 </td></tr>
-</table>
--->
 
 ### Certification platforms for pHD 1.1.0
 
