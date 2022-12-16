@@ -23,8 +23,8 @@ DH = DecentHolograms <br>
 HD = HolographicDisplays
 <table>
 <tr><td><b>Date</b></td><td><b>Java</b></td><td><b>Minecraft</b></td><td><b>DH</b></td><td><b>HD</b></td><td><b>ProtocolLib</b></td><td><b>Citizens</b></td><td><b>LuckPerms</b></td><td><b>MV-Core</b></td></tr>
-<tr><td> 2022-12-13 </td><td> 19     </td><td> Paper 1.19.3-327   </td><td>       </td><td> 3.0.1-b243 </td><td> 5.0.0-b607 </td><td> 2.0.30-b2809 </td><td> 5.4.55 </td><td> 4.3.2-b870 </td></tr>
-<tr><td> 2022-12-13 </td><td> 19     </td><td> Spigot 1.19.3-3624 </td><td>       </td><td> 3.0.1-b243 </td><td> 5.0.0-b607 </td><td> 2.0.30-b2809 </td><td> 5.4.55 </td><td> 4.3.2-b870 </td></tr>
+<tr><td> 2022-12-16 </td><td> 19     </td><td> Paper 1.19.3-327   </td><td> 2.7.8 </td><td> 3.0.1-b243 </td><td> 5.0.0-b607 </td><td> 2.0.30-b2815 </td><td> 5.4.55 </td><td> 4.3.2-b870 </td></tr>
+<tr><td> 2022-12-16 </td><td> 19     </td><td> Spigot 1.19.3-3624 </td><td> 2.7.8 </td><td> 3.0.1-b243 </td><td> 5.0.0-b607 </td><td> 2.0.30-b2815 </td><td> 5.4.55 </td><td> 4.3.2-b870 </td></tr>
 <tr><td> 2022-11-27 </td><td> 19     </td><td> Paper 1.19.2-298   </td><td> 2.7.7 </td><td> 3.0.1-b239 </td><td> 5.0.0-b605 </td><td> 2.0.30-b2769 </td><td> 5.4.53 </td><td> 4.3.2-b870 </td></tr>
 <tr><td> 2022-11-27 </td><td> 19     </td><td> Spigot 1.19.2-3608 </td><td> 2.7.7 </td><td> 3.0.1-b239 </td><td> 5.0.0-b605 </td><td> 2.0.30-b2769 </td><td> 5.4.53 </td><td> 4.3.2-b870 </td></tr>
 <tr><td> 2022-08-27 </td><td> 17.0.4 </td><td> Paper 1.19.2-134   </td><td> 2.5.3 </td><td> 3.0.0-b226 </td><td> 5.0.0-b600 </td><td> 2.0.30-b2673 </td><td> 5.4.41 </td><td> 4.3.2-b870 </td></tr>
