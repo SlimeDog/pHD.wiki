@@ -16,15 +16,18 @@ Display is always subject to the optional restrictions, listed below. For exampl
 <tr><td>NTIMES</td><td>times</td><td>integer</td><td>View the hologram a limited number of times, restricted by other options</td></tr>
 </table>
 
+🚩 Some **pHD** capabilities are supported natively by **[DecentHolograms](https://www.spigotmc.org/resources/96927/)**,
+as shown by <u>DH</u> in the following table. Native capabilities should be used where available.
+
 ### Display options
 <table>
-<tr><td><b>option</b></td><td><b>format</b></td><td><b>description</b></td></tr>
-<tr><td>distance</td><td>number</td><td>View the hologram only within the specified distance, in blocks</td></tr>
-<tr><td>seconds</td><td>integer</td><td>View the hologram for a specified duration, in seconds</td></tr>
-<tr><td>flash<br>&nbsp;</td><td>number<br>&nbsp;</td><td>Toggle the hologram on/off at the specified period, in seconds<br>Minimum 1.0; equivalent to flashOn=flashOff</td></tr>
-<tr><td>flashOn<br>&nbsp;</td><td>number<br>&nbsp;</td><td>Toggle the hologram on for a specified duration, in seconds<br>Minimum 1.0; must be combined with flashOff</td></tr>
-<tr><td>flashOff<br>&nbsp;</td><td>number<br>&nbsp;</td><td>Toggle the hologram off for a specified duration, in seconds<br>Minimum 1.0; must be combined with flashOn</td></tr>
-<tr><td>permission</td><td>string</td><td>View the hologram only with the specified permission</td></tr>
+<tr><td><b>option</b></td><td><b>format</b></td><td><b>description</b></td><td><b>native support</b></td></tr>
+<tr><td>distance</td><td>number</td><td>View the hologram only within the specified distance, in blocks</td><td>DH</td></tr>
+<tr><td>permission</td><td>string</td><td>View the hologram only with the specified permission</td><td>DH</td></tr>
+<tr><td>seconds</td><td>integer</td><td>View the hologram for a specified duration, in seconds</td><td></td></tr>
+<tr><td>flash<br>&nbsp;</td><td>number<br>&nbsp;</td><td>Toggle the hologram on/off at the specified period, in seconds<br>Minimum 1.0; equivalent to flashOn=flashOff</td><td></td></tr>
+<tr><td>flashOn<br>&nbsp;</td><td>number<br>&nbsp;</td><td>Toggle the hologram on for a specified duration, in seconds<br>Minimum 1.0; must be combined with flashOff</td><td></td></tr>
+<tr><td>flashOff<br>&nbsp;</td><td>number<br>&nbsp;</td><td>Toggle the hologram off for a specified duration, in seconds<br>Minimum 1.0; must be combined with flashOn</td><td></td></tr>
 </table>
 
 In most cases, the default values for distance and duration are used if specific values are not set. See [Configuration](https://github.com/SlimeDog/pHD/wiki/Configuration). Type ALWAYS is a special case -- see the table below.
