@@ -4,7 +4,7 @@ Supported Hologram providers: <br>
 &mdash; **[DecentHolograms](https://www.spigotmc.org/resources/96927/)** <br> 
 &mdash; **[HolographicDisplays](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)**
 
-Note that some **pHD** capabilities are supported natively by **[DecentHolograms](https://www.spigotmc.org/resources/96927/)**.
+🚩 Some **pHD** capabilities are supported natively by **[DecentHolograms](https://www.spigotmc.org/resources/96927/)**.
 See
 [How It Works](https://github.com/SlimeDog/pHD/wiki/How-It-Works)
 for more information.
