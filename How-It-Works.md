@@ -16,10 +16,9 @@ Display is always subject to the optional restrictions, listed below. For exampl
 <tr><td>NTIMES</td><td>times</td><td>integer</td><td>View the hologram a limited number of times, restricted by other options</td></tr>
 </table>
 
-🚩 Some **pHD** capabilities are supported natively by **[DecentHolograms](https://www.spigotmc.org/resources/96927/)**,
-as shown by <u>DH</u> in the following table. Native capabilities should be used where available.
-
 ### Display options
+🚩 Some **pHD** capabilities are supported natively by **[DecentHolograms (DH)](https://www.spigotmc.org/resources/96927/)**,
+as shown in the following table. Native capabilities should be used where available.
 <table>
 <tr><td><b>option</b></td><td><b>format</b></td><td><b>description</b></td><td><b>native support</b></td></tr>
 <tr><td>distance</td><td>number</td><td>View the hologram only within the specified distance, in blocks</td><td>DH</td></tr>
