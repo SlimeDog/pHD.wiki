@@ -18,7 +18,8 @@ Display is always subject to the optional restrictions, listed below. For exampl
 
 ### Display options
 🚩 Some **pHD** capabilities are supported natively by **[DecentHolograms (DH)](https://www.spigotmc.org/resources/96927/)**,
-as shown in the following table. Native capabilities should be used where available.
+as shown in the following table.<br>
+🚩 Native capabilities should be used where available.
 <table>
 <tr><td><b>option</b></td><td><b>format</b></td><td><b>description</b></td><td><b>native support</b></td></tr>
 <tr><td>distance</td><td>number</td><td>View the hologram only within the specified distance, in blocks</td><td>DH</td></tr>
