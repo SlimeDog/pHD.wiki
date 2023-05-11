@@ -28,7 +28,7 @@ See [How It Works](https://github.com/SlimeDog/pHD/wiki/How-It-Works) for suppor
 All **pHD** commands are accessible at the console, and in-game with appropriate permissions (default OP). Tab-completion is supported for all commands.
 If **LuckPerms** (5.0 or higher) is installed, tab-completion is supported for permissions in **pHD** commands.
 
-All **pHD** messages may be localized. Message changes take effect on plugin reload or server restart.
+All **pHD** messages may be localized. MiniMessage and legacy formats are supported. Message changes take effect on plugin reload or server restart.
 
 Supported data storage types include SQLITE (default) and YAML. Conversion between storage types is supported.
 
