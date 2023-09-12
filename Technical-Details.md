@@ -97,7 +97,7 @@ HD = HolographicDisplays
 <tr><td> 2020-10-13 </td><td> 11.0.8 </td><td> Spigot 1.15.2-2703 </td><td> 2.4.4-b153 </td><td> 4.6.0-b464 </td><td> 2.0.27-b2067 </td><td> 5.1.79 </td><td> 4.1.1-b777 </td></tr>
 </table>
 
-&#128681; Reminder: Only [certified releases](https://github.com/SlimeDog/pHD/wiki#version-support) are supported.
+&#128681; Reminder: Only the latest [certified release](https://github.com/SlimeDog/pHD/wiki#version-support) for each platform is supported.
 
 ### Files in plugins/pHD/
 
