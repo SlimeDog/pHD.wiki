@@ -81,7 +81,7 @@ Based on _ad hoc_ usage, subsequent
 but only **HolographicDisplays 2.4.1** has been certified.
 -->
 
-&#128681; Only certified releases are supported.
+&#128681; Reminder: Only the latest [certified release](https://github.com/SlimeDog/pHD/wiki#version-support) for each platform is supported.
 
 ***
 
