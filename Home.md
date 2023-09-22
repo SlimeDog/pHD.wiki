@@ -35,55 +35,11 @@ Supported data storage types include SQLITE (default) and YAML. Conversion betwe
 ***
 
 ### Version Support
-**pHD 1.8.0** was certified for **Spigot** **1.20.1** and **Paper** **1.20.1** with **[DecentHolograms 2.8.3](https://www.spigotmc.org/resources/96927/)** or **[HolographicDisplays 3.0.3-b257](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)**, and **[ProtocolLib 5.1.0-b652](http://ci.dmulloy2.net/job/ProtocolLib/)**.
+See [Technical Details](https://github.com/SlimeDog/pHD/wiki/Technical-Details) for a list of certified versions and platforms.
 
-**pHD 1.7.0** was certified for **Spigot** **1.19.4** and **Paper** **1.19.4** with **[DecentHolograms 2.8.1](https://www.spigotmc.org/resources/96927/)** or **[HolographicDisplays 3.0.3-b256](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)**, and **[ProtocolLib 5.0.0-b636](http://ci.dmulloy2.net/job/ProtocolLib/)**.
-
-**pHD 1.6.0** was certified for **Spigot** **1.19.4** and **Paper** **1.19.4** with **[DecentHolograms 2.8.1](https://www.spigotmc.org/resources/96927/)** or **[HolographicDisplays 3.0.2-b251](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)**, and **[ProtocolLib 5.0.0-b616](http://ci.dmulloy2.net/job/ProtocolLib/)**.
-
-<!--
-**pHD 1.6.0** was certified for **Spigot** **1.19.3** and **Paper** **1.19.3** with **[DecentHolograms 2.7.9](https://www.spigotmc.org/resources/96927/)** or **[HolographicDisplays 3.0.1-b244](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)**, and **[ProtocolLib 5.0.0-b610](http://ci.dmulloy2.net/job/ProtocolLib/)**.
-
-**pHD 1.5.0** was certified for **Spigot** **1.19.3** and **Paper** **1.19.3** with **[DecentHolograms 2.7.8](https://www.spigotmc.org/resources/96927/)** or **[HolographicDisplays 3.0.1-b243](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)**, and **[ProtocolLib 5.0.0-b606](http://ci.dmulloy2.net/job/ProtocolLib/)**.
-
-**pHD 1.5.0** was certified for **Spigot** **1.19.2** and **Paper** **1.19.2** with **[DecentHolograms 2.7.7](https://www.spigotmc.org/resources/96927/)** or **[HolographicDisplays 3.0.1-b239](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)**, and **[ProtocolLib 5.0.0-b605](http://ci.dmulloy2.net/job/ProtocolLib/)**.
--->
-
-**pHD 1.3.0** was certified for **Spigot** **1.18.2** and **Paper** **1.18.2** with **[DecentHolograms 2.3.1](https://www.spigotmc.org/resources/96927/)** or **[HolographicDisplays 3.0.0-b209](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)**, and **[ProtocolLib 5.0.0-b553](http://ci.dmulloy2.net/job/ProtocolLib/)**.
-
-<!--
-**pHD 1.2.2** was certified for **Spigot** **1.18.2** and **Paper** **1.18.2** with **[HolographicDisplays 3.0.0-b204](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)** and **[ProtocolLib 4.8.0-b547](http://ci.dmulloy2.net/job/ProtocolLib/)**.
-
-**pHD 1.2.2** was certified for **Spigot** **1.18.1** and **Paper** **1.18.1** with **[HolographicDisplays 3.0.0-b197](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)** and **[ProtocolLib 4.8.0-b540](http://ci.dmulloy2.net/job/ProtocolLib/)**.
-
-**pHD 1.2.1** was certified for **Spigot** **1.18.1** and **Paper** **1.18.1** with **[HolographicDisplays 3.0.0-b194](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)** and **[ProtocolLib 4.8.0-b540](http://ci.dmulloy2.net/job/ProtocolLib/)**.
-
-**pHD 1.2.0** was certified for **Spigot** **1.18.1** and **Paper** **1.18.1** with **[HolographicDisplays 3.0.0-b191](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)** and **[ProtocolLib 4.8.0-b540](http://ci.dmulloy2.net/job/ProtocolLib/)**.
--->
-
-**pHD 1.1.0** was certified for **Spigot** **1.17.1** and **Paper** **1.17.1** with **[HolographicDisplays 2.4.9-b179](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.7.0-b530](https://ci.dmulloy2.net/job/ProtocolLib/)**.
-
-**pHD 1.0.4** was certified for **Spigot** **1.16.5** and **Paper** **1.16.5** with **[HolographicDisplays 2.4.6-b163](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b492](https://ci.dmulloy2.net/job/ProtocolLib/)**.
-
-<!--
-**pHD 1.0.4** will be re-certified with production releases of the listed dependencies, when available.
--->
-
-**pHD 1.0.4** was certified for **Spigot** **1.15.2** with **[HolographicDisplays 2.4.4-b153](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.6.0-b464](https://ci.dmulloy2.net/job/ProtocolLib/)**.
-
-**pHD 1.0.0** was certified for **Spigot** **1.13.2** and **1.14.4** with **[HolographicDisplays 2.4.1](https://dev.bukkit.org/projects/holographic-displays/files)** and **[ProtocolLib 4.5.0](https://www.spigotmc.org/resources/protocollib.1997/history)**.
-
-Based on _ad hoc_ usage, subsequent
-**HolographicDisplays development** and **ProtocolLib development** releases are also compatible, but they are not certified.
+🚩 Only the latest certified release for each platform is supported. Please update to the latest certified NetworkInterceptor release and platform release, before proceeding.
 
 **pHD** will not be backported to support previous Spigot/Paper releases or other non-Spigot variants; please don't ask.
-
-<!--
-**HolographicDisplays 2.3.2** and **HolographicDisplays 2.4.0** should work with compatible Spigot releases,
-but only **HolographicDisplays 2.4.1** has been certified.
--->
-
-&#128681; Reminder: Only the latest [certified release](https://github.com/SlimeDog/pHD/wiki#version-support) for each platform is supported.
 
 ***
 
