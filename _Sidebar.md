@@ -1,4 +1,5 @@
 ▪ [Overview](https://github.com/SlimeDog/pHD/wiki/)<br>
+▪ [Version Support](https://github.com/SlimeDog/pHD/wiki/Version-Support)<br>
 ▪ [How It Works](https://github.com/SlimeDog/pHD/wiki/How-It-Works)<br>
 ▪ [Installation](https://github.com/SlimeDog/pHD/wiki/Installation)<br>
 ▪ [Configuration](https://github.com/SlimeDog/pHD/wiki/Configuration)<br>
