@@ -1,5 +1,10 @@
 ![pHD ▪ Manage holograms with intelligence](https://user-images.githubusercontent.com/17748923/162808644-ed963a10-12da-47a1-ab59-8e6b51858792.png)
 
+### Version Support
+See [Version Support](https://github.com/SlimeDog/pHD/wiki/Version-Support) for a list of certified versions and platforms.
+
+***
+
 Supported Hologram providers: <br> 
 &mdash; **[DecentHolograms](https://www.spigotmc.org/resources/96927/)** <br> 
 &mdash; **[HolographicDisplays](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)**
@@ -31,15 +36,6 @@ If **LuckPerms** (5.0 or higher) is installed, tab-completion is supported for p
 All **pHD** messages may be localized. MiniMessage and legacy formats are supported. Message changes take effect on plugin reload or server restart.
 
 Supported data storage types include SQLITE (default) and YAML. Conversion between storage types is supported.
-
-***
-
-### Version Support
-See [Technical Details](https://github.com/SlimeDog/pHD/wiki/Technical-Details) for a list of certified versions and platforms.
-
-🚩 Only the latest certified release for each platform is supported. Please update to the latest certified NetworkInterceptor release and platform release, before proceeding.
-
-**pHD** will not be backported to support previous Spigot/Paper releases or other non-Spigot variants; please don't ask.
 
 ***
 
