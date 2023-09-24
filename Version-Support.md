@@ -25,5 +25,7 @@ LP = LuckPerms
 <tr><td> 1.0.4 </td><td> 2021-01-15 </td><td> 11.0.9 </td><td> 1.16.5-418   </td><td> 1.16.5-2991 </td><td>       </td><td> 2.4.6-b163 </td><td> 4.6.0-b492 </td><td> 2.0.27-b2222 </td><td> 5.2.84 </td><td> 4.2.3-b821 </td></tr>
 </table>
 
-&#128681; Only the latest certified release for each platform is supported.
+&#128681; Only the latest certified release for each platform is supported. Please update to the latest certified **NetworkInterceptor** release and platform release, before proceeding.
+
+**pHD** will not be backported to support previous Spigot/Paper releases or other non-Spigot variants; please don't ask.
 
