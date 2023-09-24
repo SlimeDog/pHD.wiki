@@ -3,8 +3,6 @@
 ### Version Support
 See [Version Support](https://github.com/SlimeDog/pHD/wiki/Version-Support) for a list of certified versions and platforms.
 
-***
-
 Supported Hologram providers: <br> 
 &mdash; **[DecentHolograms](https://www.spigotmc.org/resources/96927/)** <br> 
 &mdash; **[HolographicDisplays](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)**
