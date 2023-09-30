@@ -1,5 +1,5 @@
 ▪ [Overview](https://github.com/SlimeDog/pHD/wiki/)<br>
-▪ [Version Support](https://github.com/SlimeDog/pHD/wiki/Version-Support)<br>
+▪ [Version Support](https://github.com/SlimeDog/pHD/wiki/Version-Support) &#128681;<br>
 ▪ [How It Works](https://github.com/SlimeDog/pHD/wiki/How-It-Works)<br>
 ▪ [Installation](https://github.com/SlimeDog/pHD/wiki/Installation)<br>
 ▪ [Configuration](https://github.com/SlimeDog/pHD/wiki/Configuration)<br>
@@ -16,7 +16,7 @@
 &nbsp;&nbsp; ▫ [reload](https://github.com/SlimeDog/pHD/wiki/Commands:-reload)<br>
 &nbsp;&nbsp; ▫ [convert](https://github.com/SlimeDog/pHD/wiki/Commands:-convert)<br>
 ▪ [Sample Use Cases](https://github.com/SlimeDog/pHD/wiki/Sample-Use-Cases)<br>
-▪ [Support](https://github.com/SlimeDog/pHD/wiki/Support) &#128681;<br>
+▪ [Support](https://github.com/SlimeDog/pHD/wiki/Support)<br>
 ▪ [FAQ](https://github.com/SlimeDog/pHD/wiki/FAQ)<br>
 ▪ [Technical Details](https://github.com/SlimeDog/pHD/wiki/Technical-Details)<br>
 ▪ [Futures](https://github.com/SlimeDog/pHD/wiki/Futures)<br>
