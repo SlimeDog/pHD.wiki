@@ -9,7 +9,7 @@ LP = LuckPerms
 <tr><td><b>Version</b></td><td><b>Date</b></td><td><b>Java</b></td><td><b>Paper</b></td><td><b>Spigot</b></td><td><b>DH</b></td><td><b>HD</b></td><td><b>PL</b></td><td><b>Citizens</b></td><td><b>LP</b></td><td><b>MV-Core</b></td></tr>
 <tr><td> 1.8.0 </td><td> 2023-09-30 </td><td> 21     </td><td> 1.20.2-206   </td><td> 1.20.2-3875 </td><td> 2.8.4 </td><td> <i>pending</i> </td><td> 5.1.1-b69  </td><td> <i>pending</i> </td><td> 5.4.102 </td><td> 4.3.12 </td></tr>
 <tr><td> 1.8.0 </td><td> 2023-06-15 </td><td> 20.0.1 </td><td> 1.20.1-20    </td><td> 1.20.1-3804 </td><td> 2.8.3 </td><td> 3.0.3-b257 </td><td> 5.1.0-b652  </td><td> 2.0.32-b3122 </td><td> 5.4.88 </td><td> 4.3.12 </td></tr>
-<tr><td> 1.7.0 </td><td> 2023-05-11 </td><td> 20.0.1 </td><td> 1.19.4-527   </td><td> 1.19.4-3748 </td><td> 2.8.1 </td><td> 3.0.3-b256 </td><td> 5.0.0-rc1  </td><td> 2.0.31-b3085 </td><td> 5.4.79 </td><td> 4.3.12 </td></tr>
+<tr><td> 1.7.0 </td><td> 2023-05-11 </td><td> 20.0.1 </td><td> 1.19.4-527   </td><td> 1.19.4-3748 </td><td> 2.8.1 </td><td> 3.0.3-b256 </td><td> 5.0.0-rc1  </td><td> 2.0.31-b3085 </td><td> 5.4.79 </td><td> 4.3.9  </td></tr>
 <!--
 <tr><td> 1.6.0 </td><td> 2023-03-25 </td><td> 19     </td><td> 1.19.4-466   </td><td> 1.19.4-3693 </td><td> 2.8.1 </td><td> 3.0.2-b251 </td><td> 5.0.0-b617 </td><td> 2.0.31-b2992 </td><td> 5.4.67 </td><td> 4.3.2-b870 </td></tr>
 <tr><td> 1.6.0 </td><td> 2023-01-21 </td><td> 19     </td><td> 1.19.3-381   </td><td> 1.19.3-3640 </td><td> 2.7.9 </td><td> 3.0.1-b244 </td><td> 5.0.0-b610 </td><td> 2.0.30-b2895 </td><td> 5.4.58 </td><td> 4.3.2-b870 </td></tr>
