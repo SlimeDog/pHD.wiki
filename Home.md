@@ -1,7 +1,7 @@
 ![pHD ▪ Manage holograms with intelligence](https://user-images.githubusercontent.com/17748923/162808644-ed963a10-12da-47a1-ab59-8e6b51858792.png)
 
 ### Version Support
-See [Version Support](https://github.com/SlimeDog/pHD/wiki/Version-Support) for a list of certified versions and platforms. &rarr;
+See [Version Support](https://github.com/SlimeDog/pHD/wiki/Version-Support) for a list of certified versions and platforms.
 
 Supported Hologram providers: <br> 
 &mdash; **[DecentHolograms](https://www.spigotmc.org/resources/96927/)** <br> 
