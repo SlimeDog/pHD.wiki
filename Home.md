@@ -12,6 +12,8 @@ See
 [How It Works](https://github.com/SlimeDog/pHD/wiki/How-It-Works)
 for more information.
 
+🚩 Note that **HolographicDisplays** is in maintenance-only mode. The [developer recommends](https://dev.bukkit.org/projects/holographic-displays) moving to a supported hologram provider. **pHD** will support **HolographicDisplays** so long as official builds are released. We will not support PRs.
+
 ### Overview
 Vanilla hologram providers display holograms whenever a player is within the standard Minecraft view distance.
 **pHD** adds capabilities to manage individual hologram visibility. 
