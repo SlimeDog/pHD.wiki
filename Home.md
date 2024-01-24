@@ -5,13 +5,12 @@ See [Version Support](https://github.com/SlimeDog/pHD/wiki/Version-Support) for 
 
 Supported Hologram providers: <br> 
 &mdash; **[DecentHolograms](https://www.spigotmc.org/resources/96927/)** <br> 
-&mdash; **[HolographicDisplays](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)** -- abandoned after MC 1.20.2
-
 🚩 Some **pHD** capabilities are supported natively by **[DecentHolograms](https://www.spigotmc.org/resources/96927/)**.
 See
 [How It Works](https://github.com/SlimeDog/pHD/wiki/How-It-Works)
 for more information.
 
+&mdash; **[HolographicDisplays](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)** &mdash; abandoned after MC 1.20.2<br>
 🚩 **HolographicDisplays** is no longer updated (last support for MC 1.20.2). The [developer recommends](https://dev.bukkit.org/projects/holographic-displays) moving to a supported hologram provider. **pHD** will support **HolographicDisplays** official builds through MC 1.20.2. We will not support PRs or forks.
 
 ### Overview
