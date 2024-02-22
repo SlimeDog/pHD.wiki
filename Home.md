@@ -10,8 +10,7 @@ See
 [How It Works](https://github.com/SlimeDog/pHD/wiki/How-It-Works)
 for more information.
 
-&mdash; **[HolographicDisplays](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)** &mdash;
-[ABANDONED](https://dev.bukkit.org/projects/holographic-displays)<br>
+&mdash; **[HolographicDisplays - ABANDONED](https://ci.codemc.org/job/filoghost/job/HolographicDisplays/)** <br>
 🚩 As of 2024-02-29, **HolographicDisplays** is no longer supported. The [developer recommends](https://dev.bukkit.org/projects/holographic-displays) moving to a supported hologram provider. **pHD** will support **HolographicDisplays** official builds through MC 1.20.4. We will not support PRs or forks.
 
 ### Overview
