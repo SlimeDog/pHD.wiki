@@ -7,7 +7,8 @@ PL = ProtocolLib <br>
 LP = LuckPerms
 <table>
 <tr><td><b>Version</b></td><td><b>Date</b></td><td><b>Java</b></td><td><b>Paper</b></td><td><b>Spigot</b></td><td><b>DH</b></td><td><b>HD</b></td><td><b>PL</b></td><td><b>Citizens</b></td><td><b>LP</b></td><td><b>MV-Core</b></td></tr>
-<tr><td> 1.8.0 </td><td> 2023-12-28 </td><td> 21.0.1 </td><td> 1.20.4-355   </td><td> 1.20.4-3996 </td><td> 2.8.6 </td><td> <i>(abandoned)</i> </td><td> 5.2.0-b679  </td><td> 2.0.33-b3293 </td><td> 5.4.113 </td><td> 4.3.12 </td></tr>
+<tr><td> 1.8.0 </td><td> 2024-02-21 </td><td> 21.0.2 </td><td> 1.20.4-430   </td><td> 1.20.4-4051 </td><td> 2.8.6 </td><td> 3.0.4-b264 </td><td> 5.2.0-b679  </td><td> 2.0.33-b3325 </td><td> 5.4.119 </td><td> 4.3.12 </td></tr>
+<tr><td> 1.8.0 </td><td> 2023-12-28 </td><td> 21.0.1 </td><td> 1.20.4-355   </td><td> 1.20.4-3996 </td><td> 2.8.6 </td><td> <!-- i>(abandoned)</i --> </td><td> 5.2.0-b679  </td><td> 2.0.33-b3293 </td><td> 5.4.113 </td><td> 4.3.12 </td></tr>
 <tr><td> 1.8.0 </td><td> 2023-10-01 </td><td> 21     </td><td> 1.20.2-207   </td><td> 1.20.2-3897 </td><td> 2.8.4 </td><td> 3.0.4-b259 </td><td> 5.1.1-b669  </td><td> 2.0.33-b3211 </td><td> 5.4.102 </td><td> 4.3.12 </td></tr>
 <tr><td> 1.7.0 </td><td> 2023-05-11 </td><td> 20.0.1 </td><td> 1.19.4-527   </td><td> 1.19.4-3748 </td><td> 2.8.1 </td><td> 3.0.3-b256 </td><td> 5.0.0-rc1  </td><td> 2.0.31-b3085 </td><td> 5.4.79 </td><td> 4.3.9  </td></tr>
 <!--
