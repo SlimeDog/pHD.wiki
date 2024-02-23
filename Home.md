@@ -10,12 +10,14 @@ See
 [How It Works](https://github.com/SlimeDog/pHD/wiki/How-It-Works)
 for more information.
 
-```diff
-- As of 2024-02-29, HolographicDisplays is no longer supported.
-- The developer recommends moving ASAP to a supported hologram provider.
-+ pHD will support HolographicDisplays official builds through MC 1.20.4.
-- We will not support PRs or forks.
-```
+<table><tr><td>
+<br>
+😢 <a href="https://dev.bukkit.org/projects/holographic-displays">As of 2024-02-29, <b>HolographicDisplays</b> is no longer supported</a>.<br><br>
+<b>pHD</b> will support <b>HolographicDisplays</b> official builds through MC 1.20.4.
+See <a href="https://github.com/SlimeDog/pHD/wiki/Version-Support">Version Support</a> for more information.
+We will support forks only if they are developer-released and developer-supported.<br>
+&nbsp;
+</td></tr></table>
 
 ### Overview
 Vanilla hologram providers display holograms whenever a player is within the standard Minecraft view distance.
