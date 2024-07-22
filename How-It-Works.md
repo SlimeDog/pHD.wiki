@@ -17,12 +17,12 @@ Display is always subject to the optional restrictions, listed below. For exampl
 </table>
 
 ### Display options
-🚩 Some **pHD** capabilities are supported natively by **[DecentHolograms (DH)](https://www.spigotmc.org/resources/96927/)**,
+🚩 Some **pHD** capabilities are supported natively by **[DecentHolograms (DH)](https://www.spigotmc.org/resources/96927/)** and **[FancyHolograms (FH)](https://hangar.papermc.io/Oliver/FancyHolograms)**,
 as shown in the following table.<br>
 🚩 Native capabilities should be used where available.
 <table>
 <tr><td><b>option</b></td><td><b>format</b></td><td><b>description</b></td><td><b>native support</b></td></tr>
-<tr><td>distance</td><td>number</td><td>View the hologram only within the specified distance, in blocks</td><td>DH</td></tr>
+<tr><td>distance</td><td>number</td><td>View the hologram only within the specified distance, in blocks</td><td>DH FH</td></tr>
 <tr><td>permission</td><td>string</td><td>View the hologram only with the specified permission</td><td>DH</td></tr>
 <tr><td>seconds</td><td>integer</td><td>View the hologram for a specified duration, in seconds</td><td></td></tr>
 <tr><td>flash<br>&nbsp;</td><td>number<br>&nbsp;</td><td>Toggle the hologram on/off at the specified period, in seconds<br>Minimum 1.0; equivalent to flashOn=flashOff</td><td></td></tr>
