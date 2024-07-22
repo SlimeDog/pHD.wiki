@@ -1,3 +1,4 @@
+🛑 [End Of Life](https://github.com/SlimeDog/pHD/wiki/end-of-life)<br><br>
 ▪ [Overview](https://github.com/SlimeDog/pHD/wiki/)<br>
 ▪ [Version Support](https://github.com/SlimeDog/pHD/wiki/Version-Support) &#128681;<br>
 ▪ [How It Works](https://github.com/SlimeDog/pHD/wiki/How-It-Works)<br>
